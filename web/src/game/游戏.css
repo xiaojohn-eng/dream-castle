@@ -1,0 +1,76 @@
+.g-root{position:fixed;inset:0;background:#cfe2ef;overflow:hidden;font:15px/1.4 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#3a2c26;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;overscroll-behavior:none}
+.g-root canvas.g-c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+.g-hud{position:absolute;inset:0;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.g-hud button,.g-joy,.g-panel{pointer-events:auto}
+.g-top{position:absolute;left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));display:flex;gap:8px;align-items:center}
+.g-pill{background:rgba(255,252,245,.86);border-radius:18px;padding:7px 13px;border:0;font:inherit;color:inherit;box-shadow:0 2px 8px rgba(60,40,20,.16);white-space:nowrap}
+button.g-pill{cursor:pointer}button.g-pill:hover{background:#fff}
+.g-joy{position:absolute;left:0;bottom:0;width:44%;height:62%;display:none;touch-action:none}
+.g-joy b{position:absolute;left:calc(86px + env(safe-area-inset-left));top:calc(100% - 92px - env(safe-area-inset-bottom));width:132px;height:132px;margin:-66px 0 0 -66px;border-radius:50%;background:rgba(255,255,255,.22);border:2px solid rgba(255,255,255,.55);opacity:.75}
+.g-joy b.on{opacity:1}.g-joy i{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgba(255,255,255,.88);box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.g-btns{position:absolute;right:calc(14px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));width:302px;height:238px;display:none;pointer-events:none}
+.g-btns button{pointer-events:auto;position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:rgba(255,250,240,.56);color:#3a2c26;font-weight:700;font-size:16px;line-height:1;font-family:inherit;touch-action:none;text-shadow:0 0 4px rgba(255,255,255,.9),0 1px 0 rgba(255,255,255,.6)}
+.g-btns button.down{background:rgba(255,214,120,.92);transform:scale(.94)}
+/* 右边一把按钮：跳最大，扑、滚围着它，互动在正上方（照设计书第 7 节，按钮之间至少 12 像素） */
+.g-btns .j{right:0;bottom:0;width:126px;height:126px;font-size:28px;background:rgba(255,206,92,.72)}.g-btns .v{right:138px;bottom:0;width:76px;height:76px}.g-btns .r{right:118px;bottom:96px;width:76px;height:76px}.g-btns .g{right:226px;bottom:0;width:76px;height:76px}.g-btns .e{right:214px;bottom:96px;width:60px;height:60px;font-size:15px}
+.g-btns .u{right:13px;bottom:138px;width:100px;height:100px;font-size:20px;background:rgba(150,226,160,.85);display:none}.g-btns .u.on{display:block}
+.g-btns .u i{display:block;font-style:normal;font-size:1.7em;line-height:1.15}
+/* 坐着的时候只留「下车」「跳」「表情」：扑、滚、抱用不上，还挡着自己；牵着手的「放手」照留 */
+.g-hud.sit .g-btns .v,.g-hud.sit .g-btns .r,.g-hud.sit .g-btns .g:not(.hot){display:none}
+/* 没东西可抱的时候，「抱」淡一点 */
+.g-btns .g:not(.hot):not(.down){opacity:.5}
+.touch .g-joy,.touch .g-btns{display:block}.touch .g-keys{display:none}
+.g-keys{position:absolute;left:12px;bottom:12px;max-width:calc(100vw - 24px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:6px 10px;background:rgba(255,252,245,.8);border-radius:14px;padding:7px 14px;font-size:13px;white-space:nowrap;transition:opacity .6s}
+.g-keys b{background:#fff;border-radius:5px;padding:1px 6px;margin:0 3px 0 0;box-shadow:0 1px 2px rgba(0,0,0,.18)}
+.g-tip{position:absolute;left:50%;top:74%;transform:translate(-50%,0);background:rgba(58,44,38,.82);color:#fff;border-radius:18px;padding:8px 16px;opacity:0;transition:opacity .15s;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;text-align:center}.g-tip.on{opacity:1}.g-tip b{background:#ffd678;color:#3a2c26;border-radius:6px;padding:1px 8px;margin-right:7px}
+.g-toast{position:absolute;left:50%;top:14%;transform:translateX(-50%);background:rgba(255,252,245,.94);border-radius:18px;padding:9px 18px;opacity:0;transition:opacity .25s;box-shadow:0 3px 12px rgba(60,40,20,.2);max-width:80vw;text-align:center}.g-toast.on{opacity:1}
+.g-emote{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:none;grid-template-columns:repeat(4,76px);gap:8px;background:rgba(255,252,245,.94);border-radius:22px;padding:14px;box-shadow:0 8px 30px rgba(60,40,20,.28)}.g-emote.on{display:grid}
+.g-emote button{border:0;border-radius:14px;background:#fff3da;padding:10px 4px;font-weight:600;font-size:14px;line-height:1.2;font-family:inherit;color:inherit;cursor:pointer;min-height:44px}.g-emote button.say{grid-column:span 2;background:#e6f4ff}.g-emote button:hover{filter:brightness(1.04)}.g-emote button i{display:block;font-style:normal;font-size:28px;line-height:1.15}.g-emote button.say i{display:inline;font-size:18px;margin-right:7px}
+.g-dbg{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.62);color:#d8ffd0;font:11px/1.45 ui-monospace,Menlo,monospace;padding:6px 9px;border-radius:6px;white-space:pre;pointer-events:none}
+.g-load{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:linear-gradient(#cfe6f5,#fdf3df);transition:opacity .5s;z-index:5}.g-load.off{opacity:0;pointer-events:none}
+.g-load h1{font-size:28px;margin:0}.g-bar{width:min(300px,70vw);height:12px;border-radius:6px;background:rgba(255,255,255,.7);overflow:hidden}.g-bar i{display:block;height:100%;width:0;background:#f2b544;transition:width .2s}
+.g-say{position:absolute;transform:translate(-50%,-100%);background:#fff;border-radius:16px;padding:6px 13px;box-shadow:0 2px 10px rgba(0,0,0,.2);white-space:nowrap;pointer-events:none;font-weight:600}
+.g-panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(255,252,245,.97);border-radius:24px;padding:22px;box-shadow:0 10px 40px rgba(60,40,20,.3);width:min(360px,88vw);max-height:88vh;overflow:auto;text-align:center;z-index:6}
+.g-panel h2{margin:0 0 12px;font-size:22px}.g-panel button.big{display:block;width:100%;border:0;border-radius:16px;background:#ffcf66;font-weight:700;font-size:18px;line-height:1;font-family:inherit;color:inherit;padding:16px;margin:10px 0;cursor:pointer}.g-panel button.alt{background:#e9e2d3}
+.g-panel input{width:100%;box-sizing:border-box;border:2px solid #e3d6bd;border-radius:14px;padding:12px;font:700 22px/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-align:center;text-transform:uppercase;background:#fff;color:inherit}
+.g-row{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0}.g-dot{width:38px;height:38px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.25);cursor:pointer;padding:0}.g-dot.on{border-color:#3a2c26}
+
+@media (max-height:345px),(max-width:560px) and (orientation:landscape){.g-btns{transform:scale(.84);transform-origin:right bottom}}
+@media (max-height:430px){.g-emote{grid-template-columns:repeat(8,70px);gap:6px;padding:10px}}
+/* 竖着拿手机：右边窄，按钮往上叠，都在下面三分之一 */
+@media (max-width:560px) and (orientation:portrait){.g-btns{width:242px;height:238px;right:calc(12px + env(safe-area-inset-right))}.g-joy b{width:116px;height:116px;margin:-58px 0 0 -58px;left:calc(70px + env(safe-area-inset-left));top:calc(100% - 84px - env(safe-area-inset-bottom))}.g-btns .j{width:126px;height:126px;font-size:28px}.g-btns .v{right:138px;bottom:0;width:72px;height:72px}.g-btns .r{right:106px;bottom:105px;width:72px;height:72px}.g-btns .u{right:0;bottom:138px;width:92px;height:92px;font-size:18px}.g-btns .g{right:170px;bottom:160px;width:72px;height:72px}.g-btns .e{right:97px;bottom:190px;width:58px;height:58px}}
+@media (max-width:350px) and (orientation:portrait){.g-btns{transform:scale(.86);transform-origin:right bottom}}
+@media (max-width:420px){.g-emote{grid-template-columns:repeat(4,68px)}}
+
+.g-panel[hidden]{display:none}.g-panel .me{display:flex;align-items:center;justify-content:space-between;margin:0 0 12px;font-weight:700;font-size:18px}.g-panel .me button,.g-panel .solo{border:0;background:#f1e7d3;border-radius:12px;padding:9px 13px;font-weight:600;font-size:14px;line-height:1;font-family:inherit;color:inherit}
+.g-panel .cs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.g-panel .cs{display:grid;grid-template-columns:repeat(4,1fr)}.g-panel .cs button{border:2px solid #eadfc8;border-radius:12px;background:#fff;padding:9px 2px;font-weight:600;font-size:13px;line-height:1.1;font-family:inherit;color:inherit}.g-panel .cs button.on{border-color:#e0982c;background:#ffedc4}.g-panel .or{margin:14px 0 8px;text-align:center;opacity:.7;font-size:14px}.g-panel .go{margin-top:10px}.g-panel .er{color:#c0392b;min-height:20px;margin:8px 0;text-align:center;font-weight:600}.g-panel .solo{display:block;margin:0 auto}
+.g-top button{pointer-events:auto;border:0;border-radius:14px;padding:9px 14px;margin-right:8px;background:rgba(255,252,245,.86);color:#4a3a2a;font-weight:700;font-size:14px;line-height:1;font-family:inherit}.g-top .nt{color:#fff;text-shadow:0 1px 3px #000;font-weight:600}
+@media (max-aspect-ratio:1/1) and (max-width:560px){.g-root:not(.k-on) .g-top .nt{position:absolute;left:62px;top:54px;width:max-content;max-width:calc(100vw - 170px)!important}}
+@media (max-aspect-ratio:1/1) and (max-width:374px){.g-root:not(.k-on) .g-top button{font-size:12px;padding:9px 8px;margin-right:6px}}
+@media (max-height:430px){.g-panel{padding:12px 18px;max-height:92%;overflow:auto}.g-panel h2{margin:0 0 6px;font-size:18px}.g-panel .or{margin:8px 0 4px}}
+/* 左上角几样东西排开：叫家里人来在最上，直连的字在它右边，家里人头像在它下面 */
+.g-root.k-on .g-top{top:calc(22px + env(safe-area-inset-top));left:calc(150px + env(safe-area-inset-left));z-index:3}
+.g-root .k-inv:not([hidden])~.m-row:not(.in){top:calc(78px + env(safe-area-inset-top))}
+/* 竖屏：右上是皮筒，断线那行字窄一点、折行，别钻到皮筒底下，也别碰下面的头像 */
+@media (max-aspect-ratio:1/1) and (max-width:560px){.g-root.k-on .g-top{top:calc(12px + env(safe-area-inset-top))}.g-root.k-on .g-top .nt{display:block;max-width:calc(100vw - 236px)!important;font-size:15px;line-height:1.35}}
+
+/* 选小人那页：名字后面写拿手的小东西 */
+.k-card b small{font-size:.52em;margin-left:.5em;padding:.18em .6em .22em;border-radius:99px;background:rgba(12,40,84,.42);color:#fff4de;text-shadow:none;vertical-align:.22em;white-space:nowrap}
+/* 会响：墙上乐器那排钮，给图纸钮、喇叭、齿轮让位。横着矮屏喇叭齿轮在图纸钮左边；竖屏在图纸钮下面 */
+.g-root .xh-p.w{padding-right:calc(96px + env(safe-area-inset-right))}
+@media (max-height:470px){.g-root .xh-p.w{padding-right:calc(208px + env(safe-area-inset-right))}}
+@media (max-height:470px) and (max-width:830px){.g-root .xh-p.w{top:calc(66px + env(safe-area-inset-top));padding-right:calc(96px + env(safe-area-inset-right))}}
+@media (max-width:560px) and (orientation:portrait){.g-root .xh-p.w{top:calc(206px + env(safe-area-inset-top));padding-right:0}}
+
+/* 提示牌摆哪：都在小人脚底下，都在按键条上面，互动（E）和抱（F）两块不叠。--kh 是按键条的高，界面.js 量的 */
+.g-root .g-hold{top:calc(74% + 46px)}
+.g-hud.sit .g-tip{top:auto;bottom:calc(var(--kh,0px) + 20px + env(safe-area-inset-bottom))}
+.g-hud.sit .g-hold{top:auto;bottom:calc(var(--kh,0px) + 66px + env(safe-area-inset-bottom))}
+@media (max-height:640px){.g-tip,.g-hud.sit .g-tip,.g-root .g-hold,.g-hud.sit .g-hold{top:auto;bottom:calc(var(--kh,0px) + 14px + env(safe-area-inset-bottom))}
+.g-hud:not(.touch):has(.g-hold.on) .g-tip.on{left:calc(50% - 5px);transform:translate(-100%,0);max-width:calc(50vw - 16px)}.g-hud:not(.touch):has(.g-tip.on) .g-hold.on{left:calc(50% + 5px);transform:none;max-width:calc(50vw - 16px)}}
+/* 电脑上键位图（W A S D、空格）亮着的时候：牌子站到它两边，不压着键 */
+.g-hud:not(.touch):has(.k-tip.wasd.on,.k-tip.space.on) .g-hold.g-hold{top:auto;bottom:calc(17% + 16px);left:calc(50% + 136px);transform:none;max-width:calc(50vw - 152px)}
+.g-hud:not(.touch):has(.k-tip.wasd.on,.k-tip.space.on) .g-tip.g-tip.on{top:auto;bottom:calc(17% + 16px);left:auto;right:calc(50% + 136px);transform:none;max-width:calc(50vw - 152px)}
+/* 手指点的：右边有一把按钮，左边有摇杆，牌子放中间偏左的空当 */
+.g-hud.touch .g-tip,.g-hud.touch.sit .g-tip{left:calc(50vw - 82px);max-width:calc(100vw - 496px)}
+@media (max-width:560px) and (orientation:portrait){.g-hud.touch .g-tip,.g-hud.touch.sit .g-tip{left:14px;transform:none;top:auto;bottom:calc(254px + env(safe-area-inset-bottom));max-width:calc(100vw - 196px)}.g-toast{max-width:calc(100vw - 152px);box-sizing:border-box}}

@@ -1,0 +1,266 @@
+{
+ "说明": "这九件取自公开素材合集 Objaverse 1.0。合集收它们的时候，记录写的许可是 CC BY。后来原页改了许可，或者没了。CC BY 4.0 给出去就收不回，后来拿到那份拷贝的人也照样有这个许可（许可原文第 2(a)(1) 和 2(a)(5)(A) 款）。「记录原文」照合集的元数据抄，只留了和许可有关的几栏。这份记录不是我们取用那天看的原页，那天的原页我们没有另外存。",
+ "件": [
+  {
+   "件名": "喷泉顶上的金海豚",
+   "用在": "大喷泉",
+   "原题": "Model 61A - Bottlenose Dolphin",
+   "作者": "DigitalLife3D",
+   "原页": "https://sketchfab.com/3d-models/2ec20f15b08c4c2fb16e4df5d837b893",
+   "我们取用的日子": "2026-12-22",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "改成了 CC BY-NC（不许商用）",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-016.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "2ec20f15b08c4c2fb16e4df5d837b893",
+    "uri": "https://api.sketchfab.com/v3/models/2ec20f15b08c4c2fb16e4df5d837b893",
+    "viewerUrl": "https://sketchfab.com/3d-models/2ec20f15b08c4c2fb16e4df5d837b893",
+    "name": "Model 61A - Bottlenose Dolphin",
+    "description": "This is a 3D model of a female Bottlenose dolphin (“Poli”) from Honduras (Tursiops truncatus) which was re-created from photographs and other information provided by the staff at the Roatan Institute for Marine Sciences (RIMS) at Anthony’s Key Resort in Roatan, Honduras.  Mass is 147 kg; Total length (TL) is 241 cm.\n\nCG artists Johnson Martin and Robert Gutierrez reconstructed this individual dolphin from photographs and other information using the open-access software Blender.\n\nDownloads are freely available for creative and non-profit use. To inquire about licensing, please visit www.digitallife3d.org",
+    "publishedAt": "2020-01-16T04:44:02.329760",
+    "createdAt": "2020-01-16T04:00:56.913588",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "DigitalLife3D",
+     "displayName": "DigitalLife3D",
+     "profileUrl": "https://sketchfab.com/DigitalLife3D"
+    }
+   }
+  },
+  {
+   "件名": "大壁虎",
+   "用在": "雨林玻璃地板房",
+   "原题": "Model 40A - Tokay Gecko \"Big Mama\"",
+   "作者": "DigitalLife3D",
+   "原页": "https://sketchfab.com/3d-models/27231576e5d44349891dd5e7d43056a9",
+   "我们取用的日子": "2026-12-22",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "改成了 CC BY-NC（不许商用）",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-033.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "27231576e5d44349891dd5e7d43056a9",
+    "uri": "https://api.sketchfab.com/v3/models/27231576e5d44349891dd5e7d43056a9",
+    "viewerUrl": "https://sketchfab.com/3d-models/27231576e5d44349891dd5e7d43056a9",
+    "name": "Model 40A - Tokay Gecko \"Big Mama\"",
+    "description": "This is a 3D animation of a tokay gecko (*Gekko gecko*) that was originally captured by the Beastcam technology.  Animator Johnson Martin converted the raw photogrammetry scan to this animated walk cycle.\n\nBoth low and high-resolution models will be made freely available for creative and non-profit use upon request.  For this, and to inquire about licensing, visit www.digitallife3d.org .",
+    "publishedAt": "2017-12-07T16:16:48.803457",
+    "createdAt": "2017-12-07T15:59:44.186038",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "DigitalLife3D",
+     "displayName": "DigitalLife3D",
+     "profileUrl": "https://sketchfab.com/DigitalLife3D"
+    }
+   }
+  },
+  {
+   "件名": "泳池躺椅",
+   "用在": "泳池边",
+   "原题": "Deck Chair",
+   "作者": "malovsky",
+   "原页": "https://sketchfab.com/3d-models/dc73006f2e1d439b9d080e88c3225a24",
+   "我们取用的日子": "2026-12-22",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "改成了收费",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-007.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "dc73006f2e1d439b9d080e88c3225a24",
+    "uri": "https://api.sketchfab.com/v3/models/dc73006f2e1d439b9d080e88c3225a24",
+    "viewerUrl": "https://sketchfab.com/3d-models/dc73006f2e1d439b9d080e88c3225a24",
+    "name": "Deck Chair",
+    "description": "Comfortable lounger",
+    "publishedAt": "2019-05-09T10:47:07.039760",
+    "createdAt": "2019-05-09T10:27:29.210138",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "malovsky",
+     "displayName": "Ruslan Malovsky",
+     "profileUrl": "https://sketchfab.com/malovsky"
+    }
+   }
+  },
+  {
+   "件名": "高尔夫球车",
+   "用在": "停车场",
+   "原题": "Golf Cart",
+   "作者": "Sengchor",
+   "原页": "https://sketchfab.com/3d-models/06f92d4d488d4a048360eb19667e231a",
+   "我们取用的日子": "2026-12-22",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "改成了收费",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-056.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "06f92d4d488d4a048360eb19667e231a",
+    "uri": "https://api.sketchfab.com/v3/models/06f92d4d488d4a048360eb19667e231a",
+    "viewerUrl": "https://sketchfab.com/3d-models/06f92d4d488d4a048360eb19667e231a",
+    "name": "Golf Cart",
+    "description": "golf cart or golf buggy is a small vehicle designed originally to carry two golfers and their golf clubs around a golf course or on desert trails with less effort than walking.\n \n If you like this 3d model, please like, comment and follow me.\nCheck out my new fighter jet shooter game: : https://play.google.com/store/apps/details?id=com.YourCompany.airtoair",
+    "publishedAt": "2022-07-02T03:18:32.186383",
+    "createdAt": "2022-07-02T03:04:54.767025",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "Sengchor",
+     "displayName": "Sengchor",
+     "profileUrl": "https://sketchfab.com/Sengchor"
+    }
+   }
+  },
+  {
+   "件名": "大理石洗手台",
+   "用在": "客卫前室",
+   "原题": "Marble Bathroom Sink (FREE)",
+   "作者": "dr.badass2142",
+   "原页": "https://sketchfab.com/3d-models/0c183eb640234ab38bd64980458d65e3",
+   "我们取用的日子": "2026-12-22",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "改成了网站自己的免费许可",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-081.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "0c183eb640234ab38bd64980458d65e3",
+    "uri": "https://api.sketchfab.com/v3/models/0c183eb640234ab38bd64980458d65e3",
+    "viewerUrl": "https://sketchfab.com/3d-models/0c183eb640234ab38bd64980458d65e3",
+    "name": "Marble Bathroom Sink (FREE)",
+    "description": "My Friday post. Free to use in your projects. Remember to credit me. \n\nUpdated June 8th, 2018\n\n*Please contact me if you have any questions or business inquiries:* **（邮箱略）**\n\n**You Can Also Get A Quote From Me Via Questioneer! [Google Forms](https://forms.gle/66YjCgoQgk8eUsaK6)**",
+    "publishedAt": "2017-06-23T16:10:24.009319",
+    "createdAt": "2017-06-22T02:04:28.874255",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "dr.badass2142",
+     "displayName": "Brandon Westlake",
+     "profileUrl": "https://sketchfab.com/dr.badass2142"
+    }
+   }
+  },
+  {
+   "件名": "鸭子",
+   "用在": "动物园",
+   "原题": "Duck",
+   "作者": "Yapoco",
+   "原页": "https://sketchfab.com/3d-models/1ef90928c6994bb28d8069069dd5adce",
+   "我们取用的日子": "2026-12-21",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "没了",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-066.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "1ef90928c6994bb28d8069069dd5adce",
+    "uri": "https://api.sketchfab.com/v3/models/1ef90928c6994bb28d8069069dd5adce",
+    "viewerUrl": "https://sketchfab.com/3d-models/1ef90928c6994bb28d8069069dd5adce",
+    "name": "Duck",
+    "description": "a Green head duck",
+    "publishedAt": "2022-03-31T23:04:57.921133",
+    "createdAt": "2022-03-31T23:02:16.115500",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "Yapoco",
+     "displayName": "AIUM2",
+     "profileUrl": "https://sketchfab.com/Yapoco"
+    }
+   }
+  },
+  {
+   "件名": "画架",
+   "用在": "画室效果图（现在的模型没用它）",
+   "原题": "Easel",
+   "作者": "zian_0912",
+   "原页": "https://sketchfab.com/3d-models/956b97c11aa94840a1e24ee1558fec73",
+   "我们取用的日子": "2026-12-22",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "没了",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-069.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "956b97c11aa94840a1e24ee1558fec73",
+    "uri": "https://api.sketchfab.com/v3/models/956b97c11aa94840a1e24ee1558fec73",
+    "viewerUrl": "https://sketchfab.com/3d-models/956b97c11aa94840a1e24ee1558fec73",
+    "name": "Easel",
+    "description": "Easel for my environment with 2k texture test in ue4. Feel free to download and leave a like or comment~\n______________________________________________________________________________________________________________________________________________\n\nArtstation : https://www.artstation.com/zian0912",
+    "publishedAt": "2021-06-16T15:14:35.743810",
+    "createdAt": "2021-06-16T14:55:22.392171",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "zian_0912",
+     "displayName": "Zian",
+     "profileUrl": "https://sketchfab.com/zian_0912"
+    }
+   }
+  },
+  {
+   "件名": "金毛",
+   "用在": "动物园",
+   "原题": "Golden Retriever",
+   "作者": "pewcus-tunbek-4Buvso",
+   "原页": "https://sketchfab.com/3d-models/db5d0f32c4b2406681c479f6b435494f",
+   "我们取用的日子": "2026-12-21",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "没了",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-116.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "db5d0f32c4b2406681c479f6b435494f",
+    "uri": "https://api.sketchfab.com/v3/models/db5d0f32c4b2406681c479f6b435494f",
+    "viewerUrl": "https://sketchfab.com/3d-models/db5d0f32c4b2406681c479f6b435494f",
+    "name": "Golden Retriever",
+    "description": "",
+    "publishedAt": "2021-10-07T03:50:23.841659",
+    "createdAt": "2021-10-07T03:49:05.054827",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "pewcus-tunbek-4Buvso",
+     "displayName": "AR Quick Look USDZ",
+     "profileUrl": "https://sketchfab.com/pewcus-tunbek-4Buvso"
+    }
+   }
+  },
+  {
+   "件名": "小丑鱼",
+   "用在": "宠物角、大鱼缸和泳池",
+   "原题": "Clown Fish",
+   "作者": "VapTor",
+   "原页": "https://sketchfab.com/3d-models/fe11968d55574131b1bfaa8c87566a79",
+   "我们取用的日子": "2026-12-21",
+   "合集记录写的许可": "CC BY（license: by）",
+   "原页现在": "没了",
+   "看原页的日子": "2026-12-24",
+   "记录从哪来": "Objaverse 1.0 元数据 metadata/000-013.json.gz",
+   "取得记录的日子": "2026-12-21",
+   "记录原文": {
+    "uid": "fe11968d55574131b1bfaa8c87566a79",
+    "uri": "https://api.sketchfab.com/v3/models/fe11968d55574131b1bfaa8c87566a79",
+    "viewerUrl": "https://sketchfab.com/3d-models/fe11968d55574131b1bfaa8c87566a79",
+    "name": "Clown Fish",
+    "description": "Clown Fish, Blender 2.79\n----------------------------------------------------------------------------------------",
+    "publishedAt": "2018-11-04T19:04:51.226378",
+    "createdAt": "2018-11-04T13:18:05.533451",
+    "isDownloadable": true,
+    "license": "by",
+    "user": {
+     "username": "VapTor",
+     "displayName": "BlueMesh",
+     "profileUrl": "https://sketchfab.com/VapTor"
+    }
+   }
+  }
+ ]
+}

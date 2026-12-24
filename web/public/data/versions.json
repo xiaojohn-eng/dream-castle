@@ -1,0 +1,1132 @@
+{
+ "built_at": "2026-12-24",
+ "blocks": [
+  {
+   "code": "SHELL_A",
+   "version_zh": "v5",
+   "blend_sha8": "28229d8f",
+   "glb_sha8": {
+    "d": "26e022ee",
+    "m": "5e293b3f"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "SHELL_B",
+   "version_zh": "v4",
+   "blend_sha8": "b6726a36",
+   "glb_sha8": {
+    "d": "80824455",
+    "m": "191cd349"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "SITE_A",
+   "version_zh": "v6",
+   "blend_sha8": "993c1887",
+   "glb_sha8": {
+    "d": "87faaa4e",
+    "m": "7d2eabfb"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "SITE_B",
+   "version_zh": "v6",
+   "blend_sha8": "f014dd16",
+   "glb_sha8": {
+    "d": "4fa1219a",
+    "m": "3ea549a7"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "SITE_C",
+   "version_zh": "v3",
+   "blend_sha8": "820d293d",
+   "glb_sha8": {
+    "d": "83369ba6",
+    "m": "b825dd5e"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "ZOO",
+   "version_zh": "v8",
+   "blend_sha8": "fb3bebe1",
+   "glb_sha8": {
+    "d": "662ca29e",
+    "m": "00202833"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "ROOF",
+   "version_zh": "v5",
+   "blend_sha8": "e259813e",
+   "glb_sha8": {
+    "d": "95a289fe",
+    "m": "450cc880"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "RAIN",
+   "version_zh": "v4",
+   "blend_sha8": "dff6af2a",
+   "glb_sha8": {
+    "d": "cea20b61",
+    "m": "f520dcb1"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "F2L",
+   "version_zh": "v5",
+   "blend_sha8": "b5f1c846",
+   "glb_sha8": {
+    "d": "1cd6d59f",
+    "m": "cbc6e8ff"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "F2RA",
+   "version_zh": "v6",
+   "blend_sha8": "64d135a1",
+   "glb_sha8": {
+    "d": "fd8df21d",
+    "m": "812306e3"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "F2RB",
+   "version_zh": "v6",
+   "blend_sha8": "fbf04f7e",
+   "glb_sha8": {
+    "d": "ebcfbb40",
+    "m": "ecf51ba7"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "ATR",
+   "version_zh": "v6",
+   "blend_sha8": "2571acbf",
+   "glb_sha8": {
+    "d": "2d718765",
+    "m": "052c3497"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "F1A",
+   "version_zh": "v3",
+   "blend_sha8": "01565378",
+   "glb_sha8": {
+    "d": "7ed0613c",
+    "m": "f139aa01"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "F1B",
+   "version_zh": "v4",
+   "blend_sha8": "0f2d2a05",
+   "glb_sha8": {
+    "d": "22a88bbb",
+    "m": "7620ed27"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "F1C",
+   "version_zh": "v3",
+   "blend_sha8": "7f22fd5b",
+   "glb_sha8": {
+    "d": "1c48701d",
+    "m": "0638472f"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "FTN",
+   "version_zh": "v8",
+   "blend_sha8": "9ec2d108",
+   "glb_sha8": {
+    "d": "2e2e6090",
+    "m": "9fe58dee"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "KID",
+   "version_zh": "v7",
+   "blend_sha8": "db1ba57b",
+   "glb_sha8": {
+    "d": "115eb3a5",
+    "m": "96712006"
+   },
+   "reviewed": true
+  },
+  {
+   "code": "PLAY",
+   "version_zh": "v5",
+   "blend_sha8": "ce64fc5d",
+   "glb_sha8": {
+    "d": "9c5639ac",
+    "m": "999551b5"
+   },
+   "reviewed": true
+  }
+ ],
+ "sources": {
+  "00-设计/master_plan.json": "135ee0f2"
+ },
+ "packages": {
+  "col_F1": {
+   "d": "4f016c24",
+   "m": "4f016c24"
+  },
+  "col_F2": {
+   "d": "008065aa",
+   "m": "008065aa"
+  },
+  "col_RF": {
+   "d": "130532a0",
+   "m": "130532a0"
+  },
+  "col_out": {
+   "d": "4a82f435",
+   "m": "4a82f435"
+  },
+  "facade": {
+   "d": "5e7b764b",
+   "m": "a3a38bc8"
+  },
+  "first": {
+   "d": "7e679ade",
+   "m": "10ce4918"
+  },
+  "furn_F1_DINING": {
+   "d": "42905838",
+   "m": "56d1e515"
+  },
+  "furn_F1_FOYER": {
+   "d": "b14fe888",
+   "m": "6530fdf3"
+  },
+  "furn_F1_FOYER_E": {
+   "d": "da54e60b",
+   "m": "2ac4c9be"
+  },
+  "furn_F1_FOYER_W": {
+   "d": "3099bfe9",
+   "m": "9d3783f4"
+  },
+  "furn_F1_HALL": {
+   "d": "52059b2a",
+   "m": "e463d3c0"
+  },
+  "furn_F1_KITCHEN": {
+   "d": "3a0b3b3c",
+   "m": "9e129686"
+  },
+  "furn_F1_LIVING": {
+   "d": "dbd14352",
+   "m": "9f11cd8f"
+  },
+  "furn_F1_MEDIA": {
+   "d": "b7d279e0",
+   "m": "ac1eef12"
+  },
+  "furn_F1_MUD": {
+   "d": "cfaf64a3",
+   "m": "07a65c6e"
+  },
+  "furn_F1_PANTRY": {
+   "d": "ac198b3c",
+   "m": "ee6799da"
+  },
+  "furn_F1_PETS": {
+   "d": "1fde1cf9",
+   "m": "f52eb505"
+  },
+  "furn_F1_PLAY": {
+   "d": "a0b18e96",
+   "m": "d860bf8f"
+  },
+  "furn_F1_SERVERY": {
+   "d": "08045bb4",
+   "m": "fe35cfe0"
+  },
+  "furn_F1_STAIR_E": {
+   "d": "734fdae4",
+   "m": "64445f0b"
+  },
+  "furn_F1_STAIR_W": {
+   "d": "0ad0caf0",
+   "m": "fa4de9c8"
+  },
+  "furn_F1_SUN": {
+   "d": "715b963e",
+   "m": "8bb01bca"
+  },
+  "furn_F1_TNE": {
+   "d": "9439fe56",
+   "m": "5864c109"
+  },
+  "furn_F1_TNW": {
+   "d": "42a74b16",
+   "m": "d86fbaf6"
+  },
+  "furn_F1_TOYS": {
+   "d": "0ff9b41b",
+   "m": "b2996387"
+  },
+  "furn_F1_TSE": {
+   "d": "5f4172ae",
+   "m": "d83cb2ca"
+  },
+  "furn_F1_TSW": {
+   "d": "8f79b3cc",
+   "m": "ce61d60e"
+  },
+  "furn_F1_WC1": {
+   "d": "3c4b2583",
+   "m": "c2a924bd"
+  },
+  "furn_F1_WC1_V": {
+   "d": "552ee607",
+   "m": "e3b601e8"
+  },
+  "furn_F1_WC2": {
+   "d": "6879389b",
+   "m": "0a2d7d72"
+  },
+  "furn_F1_WC3": {
+   "d": "0b2f4b62",
+   "m": "2cb102c5"
+  },
+  "furn_F2_ART": {
+   "d": "c9423522",
+   "m": "1dbe287f"
+  },
+  "furn_F2_CORR_E": {
+   "d": "76e98f15",
+   "m": "86ef1781"
+  },
+  "furn_F2_CORR_W": {
+   "d": "eb7ef8d7",
+   "m": "f0b0ada7"
+  },
+  "furn_F2_CRAFT": {
+   "d": "8aa128f5",
+   "m": "ce5430d2"
+  },
+  "furn_F2_FRONT_E": {
+   "d": "813dc2f6",
+   "m": "d7c2977b"
+  },
+  "furn_F2_FRONT_W": {
+   "d": "135fbab7",
+   "m": "d530c518"
+  },
+  "furn_F2_GALLERY": {
+   "d": "a52e9c71",
+   "m": "81ff4e5e"
+  },
+  "furn_F2_GATE": {
+   "d": "62c2af22",
+   "m": "a1979b28"
+  },
+  "furn_F2_GP1": {
+   "d": "a4b65332",
+   "m": "e018e963"
+  },
+  "furn_F2_GP1_BATH": {
+   "d": "5139864d",
+   "m": "97998db8"
+  },
+  "furn_F2_GP2": {
+   "d": "78dce3f8",
+   "m": "11bcf4f1"
+  },
+  "furn_F2_GP2_BATH": {
+   "d": "a88f5d44",
+   "m": "75f24dd0"
+  },
+  "furn_F2_GUEST": {
+   "d": "397dc388",
+   "m": "b4a26223"
+  },
+  "furn_F2_GUEST_BATH": {
+   "d": "0d958118",
+   "m": "af052d37"
+  },
+  "furn_F2_KID": {
+   "d": "876eeb02",
+   "m": "d9173d3c"
+  },
+  "furn_F2_KID_BATH": {
+   "d": "91b29b65",
+   "m": "d30598de"
+  },
+  "furn_F2_KID_TOWER": {
+   "d": "a7bc94c1",
+   "m": "0964f922"
+  },
+  "furn_F2_MASTER": {
+   "d": "8bb09024",
+   "m": "34622c81"
+  },
+  "furn_F2_MASTER_CLOSET": {
+   "d": "af708587",
+   "m": "e04d749d"
+  },
+  "furn_F2_MASTER_TOWER": {
+   "d": "86f8af91",
+   "m": "69ae93a3"
+  },
+  "furn_F2_PASS_N": {
+   "d": "089a8387",
+   "m": "cabd26af"
+  },
+  "furn_F2_PASS_S": {
+   "d": "2ca664bb",
+   "m": "490e4a4d"
+  },
+  "furn_F2_PIANO": {
+   "d": "3bfb000d",
+   "m": "9d5a0aac"
+  },
+  "furn_F2_RAIN": {
+   "d": "835a71fd",
+   "m": "621a258d"
+  },
+  "furn_F2_REAR": {
+   "d": "47ba2bf9",
+   "m": "9af8b2bc"
+  },
+  "furn_F2_SISTER": {
+   "d": "cebfde2b",
+   "m": "e674904a"
+  },
+  "furn_F2_SISTER_BATH": {
+   "d": "91a95ffc",
+   "m": "35e91908"
+  },
+  "furn_F2_STAIR_E": {
+   "d": "603656c7",
+   "m": "67c1ba58"
+  },
+  "furn_F2_STAIR_W": {
+   "d": "24d98a4f",
+   "m": "fe5edbe4"
+  },
+  "furn_F2_STORE": {
+   "d": "abaaa3f7",
+   "m": "a5ff1f4f"
+  },
+  "furn_F2_TNW": {
+   "d": "8602071c",
+   "m": "f0a48002"
+  },
+  "furn_F2_TSW": {
+   "d": "05d03281",
+   "m": "0f17dbca"
+  },
+  "furn_F2_WC": {
+   "d": "2976af44",
+   "m": "77eb9201"
+  },
+  "furn_RF_DECK_E": {
+   "d": "4a14695d",
+   "m": "563c19fb"
+  },
+  "furn_RF_DECK_S": {
+   "d": "e746c35f",
+   "m": "c618a25e"
+  },
+  "furn_RF_DECK_W": {
+   "d": "4e00954c",
+   "m": "8c2ffb24"
+  },
+  "furn_RF_GATE": {
+   "d": "40b05a1f",
+   "m": "23bd4516"
+  },
+  "furn_RF_PAVILION": {
+   "d": "5fd06244",
+   "m": "7874afb8"
+  },
+  "furn_RF_POOLDECK": {
+   "d": "48d48abb",
+   "m": "1548a83a"
+  },
+  "furn_RF_POOLHOUSE": {
+   "d": "c5f16116",
+   "m": "e50cbdf7"
+  },
+  "out_far": {
+   "d": "ea7e4ece",
+   "m": "315d5713"
+  },
+  "out_fn": {
+   "m": "b4e12c78"
+  },
+  "out_fs": {
+   "m": "0ea1ed49"
+  },
+  "out_kn": {
+   "m": "c7f14a43"
+  },
+  "out_ks": {
+   "m": "c842e192"
+  },
+  "out_n": {
+   "d": "eaa0f23f",
+   "m": "21fce58d"
+  },
+  "out_nw": {
+   "d": "e3525397",
+   "m": "028fb268"
+  },
+  "out_s": {
+   "d": "ac7106ff",
+   "m": "f7b28425"
+  },
+  "out_w": {
+   "d": "e4af5792",
+   "m": "2c10741c"
+  },
+  "shell_F1_DINING": {
+   "d": "82c78412",
+   "m": "54754b17"
+  },
+  "shell_F1_FOYER": {
+   "d": "ff7fafa2",
+   "m": "7b353ed1"
+  },
+  "shell_F1_FOYER_E": {
+   "d": "61122983",
+   "m": "708b07a0"
+  },
+  "shell_F1_FOYER_W": {
+   "d": "d69081e0",
+   "m": "6bbb91c6"
+  },
+  "shell_F1_HALL": {
+   "d": "0f2809ea",
+   "m": "286a2fc2"
+  },
+  "shell_F1_KITCHEN": {
+   "d": "e3efc2f7",
+   "m": "4e9e25ac"
+  },
+  "shell_F1_LIVING": {
+   "d": "c8bcb37a",
+   "m": "1f2ba42c"
+  },
+  "shell_F1_MEDIA": {
+   "d": "bca83add",
+   "m": "75c35ea6"
+  },
+  "shell_F1_MUD": {
+   "d": "5dea4b5d",
+   "m": "83f034d9"
+  },
+  "shell_F1_PANTRY": {
+   "d": "0372ff28",
+   "m": "d33b0598"
+  },
+  "shell_F1_PETS": {
+   "d": "2d43b737",
+   "m": "4ab89da3"
+  },
+  "shell_F1_PLAY": {
+   "d": "5b811e82",
+   "m": "fff8dc8f"
+  },
+  "shell_F1_SERVERY": {
+   "d": "bc4d98fd",
+   "m": "dc7b568f"
+  },
+  "shell_F1_STAIR_E": {
+   "d": "5f9f7fee",
+   "m": "55594d97"
+  },
+  "shell_F1_STAIR_W": {
+   "d": "4a9fa4bc",
+   "m": "a4dfa029"
+  },
+  "shell_F1_SUN": {
+   "d": "0662336e",
+   "m": "a18829c1"
+  },
+  "shell_F1_TNE": {
+   "d": "3d8e6a09",
+   "m": "e6c51594"
+  },
+  "shell_F1_TNW": {
+   "d": "59dd37a7",
+   "m": "7e473f59"
+  },
+  "shell_F1_TOYS": {
+   "d": "a3c292e7",
+   "m": "e88db828"
+  },
+  "shell_F1_TSE": {
+   "d": "3f5bec11",
+   "m": "fb548275"
+  },
+  "shell_F1_TSW": {
+   "d": "521650dd",
+   "m": "fa7743d7"
+  },
+  "shell_F1_WC1": {
+   "d": "86a931b6",
+   "m": "26fed4d5"
+  },
+  "shell_F1_WC1_V": {
+   "d": "af768c3e",
+   "m": "34217b06"
+  },
+  "shell_F1_WC2": {
+   "d": "3936f785",
+   "m": "2ff11e86"
+  },
+  "shell_F1_WC3": {
+   "d": "b485a613",
+   "m": "9c60d78e"
+  },
+  "shell_F2_ART": {
+   "d": "59fce156",
+   "m": "15a628df"
+  },
+  "shell_F2_CORR_E": {
+   "d": "41d4806c",
+   "m": "b6243104"
+  },
+  "shell_F2_CORR_W": {
+   "d": "054b85a8",
+   "m": "4840354e"
+  },
+  "shell_F2_CRAFT": {
+   "d": "4d4baad3",
+   "m": "691e7377"
+  },
+  "shell_F2_FRONT_E": {
+   "d": "86b1416e",
+   "m": "be6e2097"
+  },
+  "shell_F2_FRONT_W": {
+   "d": "4b2afd60",
+   "m": "d4677032"
+  },
+  "shell_F2_GALLERY": {
+   "d": "d7eb8375",
+   "m": "995c21a0"
+  },
+  "shell_F2_GATE": {
+   "d": "04ed337b",
+   "m": "bb81acf5"
+  },
+  "shell_F2_GP1": {
+   "d": "a4eb848b",
+   "m": "5b934f68"
+  },
+  "shell_F2_GP1_BATH": {
+   "d": "ec10a47e",
+   "m": "d49d982e"
+  },
+  "shell_F2_GP2": {
+   "d": "38206fc3",
+   "m": "566346e5"
+  },
+  "shell_F2_GP2_BATH": {
+   "d": "5a701532",
+   "m": "68eb7a9e"
+  },
+  "shell_F2_GUEST": {
+   "d": "3ef4510f",
+   "m": "c9546f39"
+  },
+  "shell_F2_GUEST_BATH": {
+   "d": "5838fe03",
+   "m": "35b05d2b"
+  },
+  "shell_F2_KID": {
+   "d": "458d154f",
+   "m": "cce5b34c"
+  },
+  "shell_F2_KID_BATH": {
+   "d": "192b1a15",
+   "m": "4bfbed87"
+  },
+  "shell_F2_KID_TOWER": {
+   "d": "a4a1ddde",
+   "m": "b7aed254"
+  },
+  "shell_F2_MASTER": {
+   "d": "e623856a",
+   "m": "a5813c1a"
+  },
+  "shell_F2_MASTER_CLOSET": {
+   "d": "c12056e7",
+   "m": "c7e1c3b6"
+  },
+  "shell_F2_MASTER_TOWER": {
+   "d": "1b2be216",
+   "m": "a24b82aa"
+  },
+  "shell_F2_PASS_N": {
+   "d": "b058f909",
+   "m": "a62c7d1b"
+  },
+  "shell_F2_PASS_S": {
+   "d": "e9bae5ea",
+   "m": "a595d57c"
+  },
+  "shell_F2_PIANO": {
+   "d": "6d92fab1",
+   "m": "20979437"
+  },
+  "shell_F2_RAIN": {
+   "d": "be86e28f",
+   "m": "2e8c17dc"
+  },
+  "shell_F2_REAR": {
+   "d": "a4a5a882",
+   "m": "58919468"
+  },
+  "shell_F2_SISTER": {
+   "d": "60553620",
+   "m": "7ae7023b"
+  },
+  "shell_F2_SISTER_BATH": {
+   "d": "3bc9408d",
+   "m": "60c69430"
+  },
+  "shell_F2_STAIR_E": {
+   "d": "81c052c4",
+   "m": "d0cbe4e9"
+  },
+  "shell_F2_STAIR_W": {
+   "d": "16191fa8",
+   "m": "b627bdb6"
+  },
+  "shell_F2_STORE": {
+   "d": "e6790457",
+   "m": "511177fa"
+  },
+  "shell_F2_TNW": {
+   "d": "3b84fcee",
+   "m": "28bfc617"
+  },
+  "shell_F2_TSW": {
+   "d": "3c067653",
+   "m": "1d674b5d"
+  },
+  "shell_F2_WC": {
+   "d": "dc61fd52",
+   "m": "d0d7b65f"
+  },
+  "shell_RF_DECK_E": {
+   "d": "5e9bd541",
+   "m": "52bc3caa"
+  },
+  "shell_RF_DECK_S": {
+   "d": "4f137a2b",
+   "m": "dc7807fd"
+  },
+  "shell_RF_DECK_W": {
+   "d": "f50060ff",
+   "m": "4c5d9176"
+  },
+  "shell_RF_GATE": {
+   "d": "a3aa9388",
+   "m": "03f56ac4"
+  },
+  "shell_RF_PAVILION": {
+   "d": "7135ed12",
+   "m": "7d1f8144"
+  },
+  "shell_RF_POOLDECK": {
+   "d": "43b73cd7",
+   "m": "b8c7112d"
+  },
+  "shell_RF_POOLHOUSE": {
+   "d": "6a1c54ac",
+   "m": "510d32c7"
+  }
+ },
+ "lightmaps": {
+  "lm_F1_FOYER_E": {
+   "d": "data/lm/lm_F1_FOYER_E.d.3bdf1e62.ktx2",
+   "m": "data/lm/lm_F1_FOYER_E.m.41195f42.ktx2"
+  },
+  "lm_F1_HALL_0": {
+   "d": "data/lm/lm_F1_HALL_0.d.0caa5378.ktx2",
+   "m": "data/lm/lm_F1_HALL_0.m.89599213.ktx2"
+  },
+  "lm_F1_HALL_1": {
+   "d": "data/lm/lm_F1_HALL_1.d.bcc82432.ktx2",
+   "m": "data/lm/lm_F1_HALL_1.m.d647cd85.ktx2"
+  },
+  "lm_F1_HALL_2": {
+   "d": "data/lm/lm_F1_HALL_2.d.4063392d.ktx2",
+   "m": "data/lm/lm_F1_HALL_2.m.4a05e239.ktx2"
+  },
+  "lm_F1_MEDIA_0": {
+   "d": "data/lm/lm_F1_MEDIA_0.d.b669b9e0.ktx2",
+   "m": "data/lm/lm_F1_MEDIA_0.m.d3414bb3.ktx2"
+  },
+  "lm_F1_MEDIA_1": {
+   "d": "data/lm/lm_F1_MEDIA_1.d.37df2c75.ktx2",
+   "m": "data/lm/lm_F1_MEDIA_1.m.7524ddf0.ktx2"
+  },
+  "lm_F1_MUD": {
+   "d": "data/lm/lm_F1_MUD.d.285b7847.ktx2",
+   "m": "data/lm/lm_F1_MUD.m.0ec07b27.ktx2"
+  },
+  "lm_F1_PANTRY": {
+   "d": "data/lm/lm_F1_PANTRY.d.77623173.ktx2",
+   "m": "data/lm/lm_F1_PANTRY.m.4b67e051.ktx2"
+  },
+  "lm_F1_STAIR_E": {
+   "d": "data/lm/lm_F1_STAIR_E.d.3f22f05a.ktx2",
+   "m": "data/lm/lm_F1_STAIR_E.m.f3bb8ee9.ktx2"
+  },
+  "lm_F1_STAIR_W": {
+   "d": "data/lm/lm_F1_STAIR_W.d.14b2e12d.ktx2",
+   "m": "data/lm/lm_F1_STAIR_W.m.b921ac14.ktx2"
+  },
+  "lm_F1_TNE": {
+   "d": "data/lm/lm_F1_TNE.d.81fdd5c6.ktx2",
+   "m": "data/lm/lm_F1_TNE.m.e113fe4c.ktx2"
+  },
+  "lm_F1_TNW": {
+   "d": "data/lm/lm_F1_TNW.d.ac3640df.ktx2",
+   "m": "data/lm/lm_F1_TNW.m.9168ba48.ktx2"
+  },
+  "lm_F1_TOYS": {
+   "d": "data/lm/lm_F1_TOYS.d.b4fb4ccb.ktx2",
+   "m": "data/lm/lm_F1_TOYS.m.dcf3f6f7.ktx2"
+  },
+  "lm_F1_TSE": {
+   "d": "data/lm/lm_F1_TSE.d.64c70534.ktx2",
+   "m": "data/lm/lm_F1_TSE.m.57eb91cf.ktx2"
+  },
+  "lm_F1_TSW": {
+   "d": "data/lm/lm_F1_TSW.d.7542e60b.ktx2",
+   "m": "data/lm/lm_F1_TSW.m.bbc7df89.ktx2"
+  },
+  "lm_F1_WC1": {
+   "d": "data/lm/lm_F1_WC1.d.091f4a28.ktx2",
+   "m": "data/lm/lm_F1_WC1.m.ac3dd9f3.ktx2"
+  },
+  "lm_F1_WC1_V": {
+   "d": "data/lm/lm_F1_WC1_V.d.7f862682.ktx2",
+   "m": "data/lm/lm_F1_WC1_V.m.de8c70cc.ktx2"
+  },
+  "lm_F1_WC2": {
+   "d": "data/lm/lm_F1_WC2.d.effd68c5.ktx2",
+   "m": "data/lm/lm_F1_WC2.m.464c9394.ktx2"
+  },
+  "lm_F1_WC3": {
+   "d": "data/lm/lm_F1_WC3.d.15ba704c.ktx2",
+   "m": "data/lm/lm_F1_WC3.m.84e3c164.ktx2"
+  },
+  "lm_F2_ART_0": {
+   "d": "data/lm/lm_F2_ART_0.d.60cd5544.ktx2",
+   "m": "data/lm/lm_F2_ART_0.m.99d789d8.ktx2"
+  },
+  "lm_F2_ART_1": {
+   "d": "data/lm/lm_F2_ART_1.d.ff415900.ktx2",
+   "m": "data/lm/lm_F2_ART_1.m.57b2267c.ktx2"
+  },
+  "lm_F2_CORR_W": {
+   "d": "data/lm/lm_F2_CORR_W.d.464c23ea.ktx2",
+   "m": "data/lm/lm_F2_CORR_W.m.fc368bc9.ktx2"
+  },
+  "lm_F2_CRAFT": {
+   "d": "data/lm/lm_F2_CRAFT.d.27592cd1.ktx2",
+   "m": "data/lm/lm_F2_CRAFT.m.ca037892.ktx2"
+  },
+  "lm_F2_FRONT_E": {
+   "d": "data/lm/lm_F2_FRONT_E.d.cb53e7c3.ktx2",
+   "m": "data/lm/lm_F2_FRONT_E.m.a76799e6.ktx2"
+  },
+  "lm_F2_FRONT_W": {
+   "d": "data/lm/lm_F2_FRONT_W.d.529386ef.ktx2",
+   "m": "data/lm/lm_F2_FRONT_W.m.5cf50350.ktx2"
+  },
+  "lm_F2_GP1": {
+   "d": "data/lm/lm_F2_GP1.d.1b77c657.ktx2",
+   "m": "data/lm/lm_F2_GP1.m.6be20d05.ktx2"
+  },
+  "lm_F2_GP1_BATH": {
+   "d": "data/lm/lm_F2_GP1_BATH.d.894fa2c2.ktx2",
+   "m": "data/lm/lm_F2_GP1_BATH.m.b76c70c4.ktx2"
+  },
+  "lm_F2_GP2": {
+   "d": "data/lm/lm_F2_GP2.d.9df05e44.ktx2",
+   "m": "data/lm/lm_F2_GP2.m.01b1bd95.ktx2"
+  },
+  "lm_F2_GP2_BATH": {
+   "d": "data/lm/lm_F2_GP2_BATH.d.a1c40485.ktx2",
+   "m": "data/lm/lm_F2_GP2_BATH.m.3308b72e.ktx2"
+  },
+  "lm_F2_GUEST": {
+   "d": "data/lm/lm_F2_GUEST.d.8813876e.ktx2",
+   "m": "data/lm/lm_F2_GUEST.m.bf260cde.ktx2"
+  },
+  "lm_F2_GUEST_BATH": {
+   "d": "data/lm/lm_F2_GUEST_BATH.d.8e79ed5c.ktx2",
+   "m": "data/lm/lm_F2_GUEST_BATH.m.46096014.ktx2"
+  },
+  "lm_F2_KID": {
+   "d": "data/lm/lm_F2_KID.d.5065e677.ktx2",
+   "m": "data/lm/lm_F2_KID.m.5a3666da.ktx2"
+  },
+  "lm_F2_KID_BATH": {
+   "d": "data/lm/lm_F2_KID_BATH.d.aab453db.ktx2",
+   "m": "data/lm/lm_F2_KID_BATH.m.74e1e8f6.ktx2"
+  },
+  "lm_F2_KID_TOWER": {
+   "d": "data/lm/lm_F2_KID_TOWER.d.2f43fbbc.ktx2",
+   "m": "data/lm/lm_F2_KID_TOWER.m.2eb121f1.ktx2"
+  },
+  "lm_F2_MASTER_0": {
+   "d": "data/lm/lm_F2_MASTER_0.d.8e647b29.ktx2",
+   "m": "data/lm/lm_F2_MASTER_0.m.af972c4f.ktx2"
+  },
+  "lm_F2_MASTER_1": {
+   "d": "data/lm/lm_F2_MASTER_1.d.aa0da776.ktx2",
+   "m": "data/lm/lm_F2_MASTER_1.m.bfaedffa.ktx2"
+  },
+  "lm_F2_MASTER_CLOSET": {
+   "d": "data/lm/lm_F2_MASTER_CLOSET.d.f6860166.ktx2",
+   "m": "data/lm/lm_F2_MASTER_CLOSET.m.887221e2.ktx2"
+  },
+  "lm_F2_MASTER_TOWER": {
+   "d": "data/lm/lm_F2_MASTER_TOWER.d.f43ae3c5.ktx2",
+   "m": "data/lm/lm_F2_MASTER_TOWER.m.79f6f7b8.ktx2"
+  },
+  "lm_F2_PASS_N": {
+   "d": "data/lm/lm_F2_PASS_N.d.4a263806.ktx2",
+   "m": "data/lm/lm_F2_PASS_N.m.5fd302cc.ktx2"
+  },
+  "lm_F2_PASS_S": {
+   "d": "data/lm/lm_F2_PASS_S.d.5f285143.ktx2",
+   "m": "data/lm/lm_F2_PASS_S.m.0e9b2200.ktx2"
+  },
+  "lm_F2_PIANO_0": {
+   "d": "data/lm/lm_F2_PIANO_0.d.1cc9c634.ktx2",
+   "m": "data/lm/lm_F2_PIANO_0.m.cf9286b8.ktx2"
+  },
+  "lm_F2_PIANO_1": {
+   "d": "data/lm/lm_F2_PIANO_1.d.caad485e.ktx2",
+   "m": "data/lm/lm_F2_PIANO_1.m.6c1f7e5b.ktx2"
+  },
+  "lm_F2_RAIN_0": {
+   "d": "data/lm/lm_F2_RAIN_0.d.a6100447.ktx2",
+   "m": "data/lm/lm_F2_RAIN_0.m.65f443f5.ktx2"
+  },
+  "lm_F2_RAIN_1": {
+   "d": "data/lm/lm_F2_RAIN_1.d.9547ef6e.ktx2",
+   "m": "data/lm/lm_F2_RAIN_1.m.86b53bf4.ktx2"
+  },
+  "lm_F2_REAR_0": {
+   "d": "data/lm/lm_F2_REAR_0.d.4f815677.ktx2",
+   "m": "data/lm/lm_F2_REAR_0.m.bd09b294.ktx2"
+  },
+  "lm_F2_REAR_1": {
+   "d": "data/lm/lm_F2_REAR_1.d.1c09fa5c.ktx2",
+   "m": "data/lm/lm_F2_REAR_1.m.540f09ad.ktx2"
+  },
+  "lm_F2_SISTER": {
+   "d": "data/lm/lm_F2_SISTER.d.0cd039c9.ktx2",
+   "m": "data/lm/lm_F2_SISTER.m.ce8a98cd.ktx2"
+  },
+  "lm_F2_SISTER_BATH": {
+   "d": "data/lm/lm_F2_SISTER_BATH.d.b0dea5a4.ktx2",
+   "m": "data/lm/lm_F2_SISTER_BATH.m.017dac19.ktx2"
+  },
+  "lm_F2_STAIR_E": {
+   "d": "data/lm/lm_F2_STAIR_E.d.5668ad95.ktx2",
+   "m": "data/lm/lm_F2_STAIR_E.m.59322f66.ktx2"
+  },
+  "lm_F2_STAIR_W": {
+   "d": "data/lm/lm_F2_STAIR_W.d.4839c4f8.ktx2",
+   "m": "data/lm/lm_F2_STAIR_W.m.577152f8.ktx2"
+  },
+  "lm_F2_STORE": {
+   "d": "data/lm/lm_F2_STORE.d.931e3a15.ktx2",
+   "m": "data/lm/lm_F2_STORE.m.a464e8f1.ktx2"
+  },
+  "lm_F2_TNW": {
+   "d": "data/lm/lm_F2_TNW.d.0032116b.ktx2",
+   "m": "data/lm/lm_F2_TNW.m.49458cf1.ktx2"
+  },
+  "lm_F2_TSW": {
+   "d": "data/lm/lm_F2_TSW.d.a32e2c06.ktx2",
+   "m": "data/lm/lm_F2_TSW.m.8bb5d5c0.ktx2"
+  },
+  "lm_F2_WC": {
+   "d": "data/lm/lm_F2_WC.d.c2dc56d8.ktx2",
+   "m": "data/lm/lm_F2_WC.m.8b6c2306.ktx2"
+  },
+  "lm_RF_DECK_E_0": {
+   "d": "data/lm/lm_RF_DECK_E_0.d.379e94ed.ktx2",
+   "m": "data/lm/lm_RF_DECK_E_0.m.d9cb58ab.ktx2"
+  },
+  "lm_RF_DECK_E_1": {
+   "d": "data/lm/lm_RF_DECK_E_1.d.15de8d9f.ktx2",
+   "m": "data/lm/lm_RF_DECK_E_1.m.1db05b1a.ktx2"
+  },
+  "lm_RF_DECK_S": {
+   "d": "data/lm/lm_RF_DECK_S.d.06ae2d14.ktx2",
+   "m": "data/lm/lm_RF_DECK_S.m.703950d4.ktx2"
+  },
+  "lm_RF_DECK_W_0": {
+   "d": "data/lm/lm_RF_DECK_W_0.d.0a1b0078.ktx2",
+   "m": "data/lm/lm_RF_DECK_W_0.m.68fbcca2.ktx2"
+  },
+  "lm_RF_DECK_W_1": {
+   "d": "data/lm/lm_RF_DECK_W_1.d.a0bd1a54.ktx2",
+   "m": "data/lm/lm_RF_DECK_W_1.m.831c5e72.ktx2"
+  },
+  "lm_RF_GATE": {
+   "d": "data/lm/lm_RF_GATE.d.6fabc982.ktx2",
+   "m": "data/lm/lm_RF_GATE.m.348c38e9.ktx2"
+  },
+  "lm_RF_POOLDECK_0": {
+   "d": "data/lm/lm_RF_POOLDECK_0.d.d3e6f846.ktx2",
+   "m": "data/lm/lm_RF_POOLDECK_0.m.14d06b20.ktx2"
+  },
+  "lm_RF_POOLDECK_1": {
+   "d": "data/lm/lm_RF_POOLDECK_1.d.57871e64.ktx2",
+   "m": "data/lm/lm_RF_POOLDECK_1.m.be5ddd97.ktx2"
+  },
+  "lm_RF_POOLDECK_2": {
+   "d": "data/lm/lm_RF_POOLDECK_2.d.16320adb.ktx2",
+   "m": "data/lm/lm_RF_POOLDECK_2.m.9b1112f5.ktx2"
+  },
+  "lm_RF_POOLHOUSE": {
+   "d": "data/lm/lm_RF_POOLHOUSE.d.180ef1a4.ktx2",
+   "m": "data/lm/lm_RF_POOLHOUSE.m.760bc8ed.ktx2"
+  },
+  "lm_F1_DINING_0": {
+   "d": "data/lm/lm_F1_DINING_0.day.d.989e71ce.ktx2",
+   "m": "data/lm/lm_F1_DINING_0.day.m.f33450de.ktx2"
+  },
+  "lm_F1_DINING_1": {
+   "d": "data/lm/lm_F1_DINING_1.day.d.d90ca370.ktx2",
+   "m": "data/lm/lm_F1_DINING_1.day.m.fbc33ef4.ktx2"
+  },
+  "lm_F1_FOYER_0": {
+   "d": "data/lm/lm_F1_FOYER_0.day.d.6e72eb97.ktx2",
+   "m": "data/lm/lm_F1_FOYER_0.day.m.ac341689.ktx2"
+  },
+  "lm_F1_FOYER_1": {
+   "d": "data/lm/lm_F1_FOYER_1.day.d.817e1ce5.ktx2",
+   "m": "data/lm/lm_F1_FOYER_1.day.m.66f5bbc7.ktx2"
+  },
+  "lm_F1_FOYER_W_0": {
+   "d": "data/lm/lm_F1_FOYER_W_0.day.d.e9b1eeeb.ktx2",
+   "m": "data/lm/lm_F1_FOYER_W_0.day.m.02828b82.ktx2"
+  },
+  "lm_F1_FOYER_W_1": {
+   "d": "data/lm/lm_F1_FOYER_W_1.day.d.e121b924.ktx2",
+   "m": "data/lm/lm_F1_FOYER_W_1.day.m.f6de22d4.ktx2"
+  },
+  "lm_F1_KITCHEN_0": {
+   "d": "data/lm/lm_F1_KITCHEN_0.day.d.d17811ad.ktx2",
+   "m": "data/lm/lm_F1_KITCHEN_0.day.m.ec35d01a.ktx2"
+  },
+  "lm_F1_KITCHEN_1": {
+   "d": "data/lm/lm_F1_KITCHEN_1.day.d.350b363a.ktx2",
+   "m": "data/lm/lm_F1_KITCHEN_1.day.m.b96fdfbc.ktx2"
+  },
+  "lm_F1_LIVING_0": {
+   "d": "data/lm/lm_F1_LIVING_0.day.d.a45a6099.ktx2",
+   "m": "data/lm/lm_F1_LIVING_0.day.m.d0907cdc.ktx2"
+  },
+  "lm_F1_LIVING_1": {
+   "d": "data/lm/lm_F1_LIVING_1.day.d.f892b929.ktx2",
+   "m": "data/lm/lm_F1_LIVING_1.day.m.55998a33.ktx2"
+  },
+  "lm_F1_PETS_0": {
+   "d": "data/lm/lm_F1_PETS_0.day.d.67196c14.ktx2",
+   "m": "data/lm/lm_F1_PETS_0.day.m.7c69766d.ktx2"
+  },
+  "lm_F1_PETS_1": {
+   "d": "data/lm/lm_F1_PETS_1.day.d.c06aa702.ktx2",
+   "m": "data/lm/lm_F1_PETS_1.day.m.0800bd4a.ktx2"
+  },
+  "lm_F1_PLAY_0": {
+   "d": "data/lm/lm_F1_PLAY_0.day.d.e78e3705.ktx2",
+   "m": "data/lm/lm_F1_PLAY_0.day.m.fbe38bf5.ktx2"
+  },
+  "lm_F1_PLAY_1": {
+   "d": "data/lm/lm_F1_PLAY_1.day.d.91c3f29f.ktx2",
+   "m": "data/lm/lm_F1_PLAY_1.day.m.dc9ab2ea.ktx2"
+  },
+  "lm_F1_SERVERY_0": {
+   "d": "data/lm/lm_F1_SERVERY_0.day.d.445caf3c.ktx2",
+   "m": "data/lm/lm_F1_SERVERY_0.day.m.3ea6ffab.ktx2"
+  },
+  "lm_F1_SERVERY_1": {
+   "d": "data/lm/lm_F1_SERVERY_1.day.d.f56e90b7.ktx2",
+   "m": "data/lm/lm_F1_SERVERY_1.day.m.07b7ce9b.ktx2"
+  },
+  "lm_F1_SUN_0": {
+   "d": "data/lm/lm_F1_SUN_0.day.d.46effb9c.ktx2",
+   "m": "data/lm/lm_F1_SUN_0.day.m.c3d1f794.ktx2"
+  },
+  "lm_F1_SUN_1": {
+   "d": "data/lm/lm_F1_SUN_1.day.d.442686a2.ktx2",
+   "m": "data/lm/lm_F1_SUN_1.day.m.c9f6c1a1.ktx2"
+  },
+  "lm_F2_CORR_E_0": {
+   "d": "data/lm/lm_F2_CORR_E_0.day.d.9a2b4a85.ktx2",
+   "m": "data/lm/lm_F2_CORR_E_0.day.m.02765bbd.ktx2"
+  },
+  "lm_F2_CORR_E_1": {
+   "d": "data/lm/lm_F2_CORR_E_1.day.d.84bb2335.ktx2",
+   "m": "data/lm/lm_F2_CORR_E_1.day.m.d279646f.ktx2"
+  },
+  "lm_F2_GALLERY_0": {
+   "d": "data/lm/lm_F2_GALLERY_0.day.d.69b59ef2.ktx2",
+   "m": "data/lm/lm_F2_GALLERY_0.day.m.af4cc05e.ktx2"
+  },
+  "lm_F2_GALLERY_1": {
+   "d": "data/lm/lm_F2_GALLERY_1.day.d.6278824e.ktx2",
+   "m": "data/lm/lm_F2_GALLERY_1.day.m.5aeaa2b8.ktx2"
+  },
+  "lm_F2_GATE_0": {
+   "d": "data/lm/lm_F2_GATE_0.day.d.3a6d90a8.ktx2",
+   "m": "data/lm/lm_F2_GATE_0.day.m.2d319fec.ktx2"
+  },
+  "lm_F2_GATE_1": {
+   "d": "data/lm/lm_F2_GATE_1.day.d.283b80f3.ktx2",
+   "m": "data/lm/lm_F2_GATE_1.day.m.cab52ad5.ktx2"
+  },
+  "lm_RF_PAVILION_0": {
+   "d": "data/lm/lm_RF_PAVILION_0.day.d.5c0bbe12.ktx2",
+   "m": "data/lm/lm_RF_PAVILION_0.day.m.1cb73525.ktx2"
+  },
+  "lm_RF_PAVILION_1": {
+   "d": "data/lm/lm_RF_PAVILION_1.day.d.95a4778b.ktx2",
+   "m": "data/lm/lm_RF_PAVILION_1.day.m.9cb1e81d.ktx2"
+  },
+  "lm_FACADE_0": {
+   "d": "data/lm/lm_FACADE_0.day.d.de27f16a.ktx2",
+   "m": "data/lm/lm_FACADE_0.day.m.54fcc068.ktx2"
+  }
+ }
+}

@@ -1,0 +1,1603 @@
+{
+ "version": "2026-12-24",
+ "generator": "web/scripts/build_words.py",
+ "source": "00-设计/孩子原话.md",
+ "count": 43,
+ "unmatched": [],
+ "items": [
+  {
+   "n": 1,
+   "said_zh": "我想要做一个别墅是三D的。",
+   "wishes": [
+    "W01"
+   ],
+   "design_zh": [
+    "整套按真实尺寸建三维模型，网页里能转着看、分层看、走进去"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "孩子要的就是能看能逛的 3D"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 2,
+   "said_zh": "我们刚进去的时候是一个大喷泉，是那种西式的。",
+   "wishes": [
+    "W02"
+   ],
+   "design_zh": [
+    "大门进来沿林荫道正对巴洛克三层大喷泉"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "进门第一眼最震撼"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 3,
+   "said_zh": "这个整个别墅是一种西式氛围。",
+   "wishes": [
+    "W03"
+   ],
+   "design_zh": [
+    "法国卢瓦尔河谷文艺复兴城堡：米白石墙、蓝灰板岩陡屋顶、圆塔尖顶、老虎窗、高烟囱"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "西式城堡里最温柔好看的一种"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 4,
+   "said_zh": "那个大喷泉旁边围了很多花坛，花坛旁边还有很多小路，可以走进去。",
+   "wishes": [
+    "W04",
+    "W05"
+   ],
+   "design_zh": [
+    "喷泉四周 8 块法式刺绣花坛，左右对称",
+    "中轴、横轴、两条斜路、喷泉环路，每块花坛里还有 2 条弯进去的小径和日晷或石凳"
+   ],
+   "change": [
+    "保留",
+    "保留"
+   ],
+   "why_zh": [
+    "",
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 5,
+   "said_zh": "外面有一个大围栏围着整个别墅，是那种白色砖头砌的。",
+   "wishes": [
+    "W06"
+   ],
+   "design_zh": [
+    "以白砖为主的 2.4 m 围墙：每 12 m 一樘铁艺透景窗"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "全是实墙像被关起来；开透景窗，从外面看得到花园，主体仍是白砖"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 6,
+   "said_zh": "然后有个大门，大铁门，是那种欧洲那种门。",
+   "wishes": [
+    "W07"
+   ],
+   "design_zh": [
+    "8 m 宽欧式双开铸铁大门，局部贴金，圆头矛尖"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "尖头改圆头，孩子爬门不会扎到"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 7,
+   "said_zh": "进去还有停车场，车可以开进去。",
+   "wishes": [
+    "W08"
+   ],
+   "design_zh": [
+    "车从大门沿前庭东侧开到正门前的落客广场掉头；东边 16 位停车场和 6 车位车库"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "车只走东半边，孩子从正门去喷泉、游乐场都不用过车道"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P41",
+    "P40"
+   ],
+   "renders": [
+    {
+     "id": "C01",
+     "name_zh": "大门进来看城堡与喷泉",
+     "thumb": "media/render/C01.thumb.d4a8511a.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 8,
+   "said_zh": "然后到内部，这个别墅是一个城堡的形状。",
+   "wishes": [
+    "W09"
+   ],
+   "design_zh": [
+    "四座圆角塔、中轴门楼主塔（塔顶观星台、十二生肖大钟）、两座楼梯塔、陡屋顶、老虎窗、高烟囱"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    },
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P13",
+    "P72"
+   ],
+   "renders": [
+    {
+     "id": "C10",
+     "name_zh": "餐厅与厨房",
+     "thumb": "media/render/C10.thumb.d989cb1d.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    },
+    {
+     "level": "RF",
+     "title": "屋顶"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 9,
+   "said_zh": "里头刚进去右手边是餐厅和厨房。",
+   "wishes": [
+    "W10"
+   ],
+   "design_zh": [
+    "一进门右手一道拱门直接看到餐厅长桌；后面是早餐圆厅、备餐间、厨房"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P13"
+   ],
+   "renders": [
+    {
+     "id": "C10",
+     "name_zh": "餐厅与厨房",
+     "thumb": "media/render/C10.thumb.d989cb1d.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 10,
+   "said_zh": "然后左手边就是一个小朋友打闹的地方。",
+   "wishes": [
+    "W11"
+   ],
+   "design_zh": [
+    "一进门左手一道拱门直接看到打闹区（全软地面、攀爬墙、球池、滑梯出口）"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    },
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P66"
+   ],
+   "renders": [
+    {
+     "id": "C11",
+     "name_zh": "儿童打闹区",
+     "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+    },
+    {
+     "id": "C14",
+     "name_zh": "琴房",
+     "thumb": "media/render/C14.thumb.84f3c03a.jpg"
+    },
+    {
+     "id": "C19",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/render/C19.thumb.780d23be.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 11,
+   "said_zh": "然后中间有一个大的旋转楼梯。",
+   "wishes": [
+    "W12"
+   ],
+   "design_zh": [
+    "通高圆厅正中一座玻璃旋转楼梯，从一楼转到屋顶"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 12,
+   "said_zh": "从那个楼梯上去右手边是卧室，有好几个。",
+   "wishes": [
+    "W13"
+   ],
+   "design_zh": [
+    "二楼出楼梯面朝屋里，右手（东）6 间卧室，每间都有外窗和卫生间"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P33",
+    "P34",
+    "P31"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 13,
+   "said_zh": "左手边是什么琴房啊，画室啊什么的。",
+   "wishes": [
+    "W14"
+   ],
+   "design_zh": [
+    "二楼左手（西）：琴房、画室、积木手工室"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P64",
+    "P38",
+    "P37"
+   ],
+   "renders": [
+    {
+     "id": "C14",
+     "name_zh": "琴房",
+     "thumb": "media/render/C14.thumb.84f3c03a.jpg"
+    },
+    {
+     "id": "C15",
+     "name_zh": "画室",
+     "thumb": "media/render/C15.thumb.4745b968.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 14,
+   "said_zh": "然后还有一层上到顶端就是一个很大的无边泳池。",
+   "wishes": [
+    "W15"
+   ],
+   "design_zh": [
+    "屋顶后半部做平台，26×5.8 m 抬高的无边泳池朝大花园，上面星星镂空顶棚"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "正面留坡屋顶和塔楼保住城堡样子；泳池抬高、溢水堰外做下沉接水台，护栏比水面低，才真的「无边」"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "RF",
+     "title": "屋顶"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 15,
+   "said_zh": "上面是镂空的。",
+   "wishes": [
+    "W15"
+   ],
+   "design_zh": [
+    "屋顶后半部做平台，26×5.8 m 抬高的无边泳池朝大花园，上面星星镂空顶棚"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "正面留坡屋顶和塔楼保住城堡样子；泳池抬高、溢水堰外做下沉接水台，护栏比水面低，才真的「无边」"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "RF",
+     "title": "屋顶"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 16,
+   "said_zh": "然后那个楼梯旁边还有一个透明的电梯。",
+   "wishes": [
+    "W16"
+   ],
+   "design_zh": [
+    "楼梯东边一部全玻璃观光电梯，停一楼、二楼、屋顶"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "老人上下楼也靠它；到屋顶要大人刷卡"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    },
+    {
+     "level": "RF",
+     "title": "屋顶"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 17,
+   "said_zh": "那个电梯可以直通很高的地方，直通最顶层的无边泳池。",
+   "wishes": [
+    "W15",
+    "W16"
+   ],
+   "design_zh": [
+    "屋顶后半部做平台，26×5.8 m 抬高的无边泳池朝大花园，上面星星镂空顶棚",
+    "楼梯东边一部全玻璃观光电梯，停一楼、二楼、屋顶"
+   ],
+   "change": [
+    "调整",
+    "保留"
+   ],
+   "why_zh": [
+    "正面留坡屋顶和塔楼保住城堡样子；泳池抬高、溢水堰外做下沉接水台，护栏比水面低，才真的「无边」",
+    "老人上下楼也靠它；到屋顶要大人刷卡"
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "RF",
+     "title": "屋顶"
+    },
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 18,
+   "said_zh": "那个楼梯是玻璃做的，里头还有很多花。",
+   "wishes": [
+    "W17"
+   ],
+   "design_zh": [
+    "夹层玻璃踏步里夹压花，中间一根半径 1.0 m 的通高玻璃花柱种真花"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "RF",
+     "title": "屋顶"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 19,
+   "said_zh": "然后我想要一个房间在二楼左手边有一个房间，它的底下是像生态公园，就亚马逊雨林的那种感觉，底下全是什么塑料花上面铺满玻璃，踩着就感觉很神奇。",
+   "wishes": [
+    "W18"
+   ],
+   "design_zh": [
+    "雨林玻璃地板房：1.2 m 深雨林景箱，上铺防滑钢化夹层玻璃"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "全用塑料花会假、会落灰；仿真花草加真苔藓、雾和小溪，更像真的"
+   ],
+   "panos": [
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P67",
+    "P37"
+   ],
+   "renders": [
+    {
+     "id": "C14",
+     "name_zh": "琴房",
+     "thumb": "media/render/C14.thumb.84f3c03a.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 20,
+   "said_zh": "然后还想要一个空房间用来堆杂物。",
+   "wishes": [
+    "W19"
+   ],
+   "design_zh": [
+    "二楼杂物间 20 m²，一楼还有玩具收纳间"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    },
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    }
+   ],
+   "panos_coming": [],
+   "renders": [
+    {
+     "id": "C11",
+     "name_zh": "儿童打闹区",
+     "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+    },
+    {
+     "id": "C14",
+     "name_zh": "琴房",
+     "thumb": "media/render/C14.thumb.84f3c03a.jpg"
+    },
+    {
+     "id": "C19",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/render/C19.thumb.780d23be.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    },
+    {
+     "level": "F1",
+     "title": "一层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 21,
+   "said_zh": "每层都要有厕所。",
+   "wishes": [
+    "W20"
+   ],
+   "design_zh": [
+    "一层 3 处（客卫、儿童卫生间、花园卫生间）、二层 7 处、屋顶泳池更衣间 1 处"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    },
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    },
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    }
+   ],
+   "panos_coming": [],
+   "renders": [
+    {
+     "id": "C11",
+     "name_zh": "儿童打闹区",
+     "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+    },
+    {
+     "id": "C19",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/render/C19.thumb.780d23be.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    },
+    {
+     "level": "RF",
+     "title": "屋顶"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 22,
+   "said_zh": "然后非常美丽，非常大。",
+   "wishes": [
+    "W21"
+   ],
+   "design_zh": [
+    "主体每层约 1300 m²，一层层高 4.8 m，二层 4.2 m，庄园约 6.6 公顷"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    },
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P21",
+    "P22",
+    "P39"
+   ],
+   "renders": [
+    {
+     "id": "C17",
+     "name_zh": "客厅",
+     "thumb": "media/render/C17.thumb.53a52d3a.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    },
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 23,
+   "said_zh": "然后第二层右手边不是都是房间，住的房间嘛。",
+   "wishes": [
+    "W22"
+   ],
+   "design_zh": [
+    "父母、妹妹、外公外婆、爷爷奶奶、孩子自己、客房，共 6 间"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "老人房门开在回廊上，出门几步就是电梯"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P33",
+    "P34"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 24,
+   "said_zh": "我的爸爸妈妈的，我妹妹的，然后外婆外公的，爷爷奶奶的，至少得有六个房间。",
+   "wishes": [
+    "W22"
+   ],
+   "design_zh": [
+    "父母、妹妹、外公外婆、爷爷奶奶、孩子自己、客房，共 6 间"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "老人房门开在回廊上，出门几步就是电梯"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P33",
+    "P34"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 25,
+   "said_zh": "然后那个房间我的想要一个好玩一点的房间。",
+   "wishes": [
+    "W23"
+   ],
+   "design_zh": [
+    "双层床做成小楼阁：下层书房，上层卧榻，带抽屉的小楼梯"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "直梯晚上爬容易摔；台面抬高，坐着学习不顶头"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 26,
+   "said_zh": "把房间想象在你想有的。",
+   "wishes": [
+    "W23"
+   ],
+   "design_zh": [
+    "双层床做成小楼阁：下层书房，上层卧榻，带抽屉的小楼梯"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "直梯晚上爬容易摔；台面抬高，坐着学习不顶头"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 27,
+   "said_zh": "我的房间里刚进去有一个大床。",
+   "wishes": [
+    "W23"
+   ],
+   "design_zh": [
+    "双层床做成小楼阁：下层书房，上层卧榻，带抽屉的小楼梯"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "直梯晚上爬容易摔；台面抬高，坐着学习不顶头"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 28,
+   "said_zh": "那个床是双层的。",
+   "wishes": [
+    "W23"
+   ],
+   "design_zh": [
+    "双层床做成小楼阁：下层书房，上层卧榻，带抽屉的小楼梯"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "直梯晚上爬容易摔；台面抬高，坐着学习不顶头"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 29,
+   "said_zh": "下面是工作学习的地方，上头是睡觉的地方，非常的大。",
+   "wishes": [
+    "W23"
+   ],
+   "design_zh": [
+    "双层床做成小楼阁：下层书房，上层卧榻，带抽屉的小楼梯"
+   ],
+   "change": [
+    "调整"
+   ],
+   "why_zh": [
+    "直梯晚上爬容易摔；台面抬高，坐着学习不顶头"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 30,
+   "said_zh": "然后旁边堆满了好多玩偶那种很可爱的堆起来在做成了一个沙发，可以坐的那种。",
+   "wishes": [
+    "W24"
+   ],
+   "design_zh": [
+    "十二生肖毛绒玩偶堆成大沙发，下面结实的沙发底座"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 31,
+   "said_zh": "然后整个就要绿色系的。",
+   "wishes": [
+    "W25"
+   ],
+   "design_zh": [
+    "月洞门、彩画藻井、红柱金饰、博古架、隔扇花窗、福海楼阁壁画、十二生肖钟"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "按孩子最后改的来"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": [],
+   "change_note": {
+    "kind": "后来改了",
+    "to": 43,
+    "note_zh": "孩子后来改口了：房间不要绿色系，要像圆明园一样。"
+   }
+  },
+  {
+   "n": 32,
+   "said_zh": "然后整个房子是夏天很凉快，冬天很暖和的。",
+   "wishes": [
+    "W26"
+   ],
+   "design_zh": [
+    "厚墙保温、三层 Low-E 玻璃、地源热泵+地暖、新风热回收、外遮阳、穹顶拔风、屋顶架空隔热、车库太阳能"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P41",
+    "P40"
+   ],
+   "renders": [
+    {
+     "id": "C01",
+     "name_zh": "大门进来看城堡与喷泉",
+     "thumb": "media/render/C01.thumb.d4a8511a.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": [
+    {
+     "href": "#/climate",
+     "title_zh": "夏天、冬天两张剖面图"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "said_zh": "还有一个游乐场在第一层。",
+   "wishes": [
+    "W27"
+   ],
+   "design_zh": [
+    "前庭西边紧挨着的游乐场：家庭过山车+秋千滑梯沙坑"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 34,
+   "said_zh": "一层那个喷泉旁边。",
+   "wishes": [
+    "W27"
+   ],
+   "design_zh": [
+    "前庭西边紧挨着的游乐场：家庭过山车+秋千滑梯沙坑"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 35,
+   "said_zh": "要建一个小小的过山车，就像游乐场一样的设计。",
+   "wishes": [
+    "W27"
+   ],
+   "design_zh": [
+    "前庭西边紧挨着的游乐场：家庭过山车+秋千滑梯沙坑"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 36,
+   "said_zh": "你再把你想象中的梦幻的房子，你也给爸爸妈妈买的房子都设计进去。",
+   "wishes": [
+    "W28"
+   ],
+   "design_zh": [
+    "加了门楼观星台、生肖大钟、树屋、滑梯、迷宫、蝴蝶花园、萤火虫灯、触摸浅池等；父母主卧是全屋最好的套房"
+   ],
+   "change": [
+    "新增"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    },
+    {
+     "id": "P36",
+     "name_zh": "琴房",
+     "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+    },
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P72",
+    "P66",
+    "P22"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    },
+    {
+     "level": "RF",
+     "title": "屋顶"
+    },
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 37,
+   "said_zh": "然后那里晴天 有很多小动物。",
+   "wishes": [
+    "W29"
+   ],
+   "design_zh": [
+    "动物白天在草场晒太阳，每个分区有棚舍躲雨"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P53"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 38,
+   "said_zh": "房子里要有一个，房子外面的大花园里，那个大花园要很大很大很大很大。",
+   "wishes": [
+    "W30",
+    "W31"
+   ],
+   "design_zh": [
+    "设计师猜的：一层室内小森林·宠物角、二层雨林房",
+    "城堡后面约 2.1 公顷的大花园（不含动物园）"
+   ],
+   "change": [
+    "新增",
+    "保留"
+   ],
+   "why_zh": [
+    "可能是口误改口；猜的不占别的愿望",
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    },
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P39",
+    "P46"
+   ],
+   "renders": [
+    {
+     "id": "C11",
+     "name_zh": "儿童打闹区",
+     "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+    },
+    {
+     "id": "C19",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/render/C19.thumb.780d23be.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "F2",
+     "title": "二层"
+    },
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": [],
+   "change_note": {
+    "kind": "说了一半",
+    "to": null,
+    "note_zh": "这句先说「房子里要有一个」，没说完就改说外面的大花园。我们两头都做了：屋里有小森林宠物角和雨林房，屋外有很大的花园。"
+   }
+  },
+  {
+   "n": 39,
+   "said_zh": "还要做一个像动物园一样的东西。",
+   "wishes": [
+    "W32"
+   ],
+   "design_zh": [
+    "西北角小动物园：羊驼、梅花鹿、兔子村、猫院、狗场、谷仓；鱼在鱼缸、触摸池和锦鲤池"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    },
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P53"
+   ],
+   "renders": [
+    {
+     "id": "C11",
+     "name_zh": "儿童打闹区",
+     "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+    },
+    {
+     "id": "C19",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/render/C19.thumb.780d23be.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 40,
+   "said_zh": "我要养羊驼，要养小兔子，要养梅花鹿。",
+   "wishes": [
+    "W32"
+   ],
+   "design_zh": [
+    "西北角小动物园：羊驼、梅花鹿、兔子村、猫院、狗场、谷仓；鱼在鱼缸、触摸池和锦鲤池"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    ""
+   ],
+   "panos": [
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    },
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P53"
+   ],
+   "renders": [
+    {
+     "id": "C11",
+     "name_zh": "儿童打闹区",
+     "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+    },
+    {
+     "id": "C19",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/render/C19.thumb.780d23be.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 41,
+   "said_zh": "要养小猫、小狗的那种很多动物，还有什么鱼类，还要做个大泳池，里头装着鱼。",
+   "wishes": [
+    "W32",
+    "W33"
+   ],
+   "design_zh": [
+    "西北角小动物园：羊驼、梅花鹿、兔子村、猫院、狗场、谷仓；鱼在鱼缸、触摸池和锦鲤池",
+    "大泳池北边玻璃墙大鱼缸（水不相通）+东边触摸浅池真的能和小鱼玩"
+   ],
+   "change": [
+    "保留",
+    "调整"
+   ],
+   "why_zh": [
+    "",
+    "人和鱼泡同一池水，鱼和人都会生病；触摸浅池不放消毒水，能把脚伸进去让小鱼亲"
+   ],
+   "panos": [
+    {
+     "id": "P17",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/pano/P17.thumb.32f65676.jpg"
+    },
+    {
+     "id": "P15",
+     "name_zh": "厨房",
+     "thumb": "media/pano/P15.thumb.69802375.jpg"
+    }
+   ],
+   "panos_coming": [
+    "P53"
+   ],
+   "renders": [
+    {
+     "id": "C11",
+     "name_zh": "儿童打闹区",
+     "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+    },
+    {
+     "id": "C19",
+     "name_zh": "室内小森林宠物角",
+     "thumb": "media/render/C19.thumb.780d23be.jpg"
+    }
+   ],
+   "plans": [
+    {
+     "level": "F1",
+     "title": "一层"
+    },
+    {
+     "level": "SITE",
+     "title": "总平面"
+    }
+   ],
+   "pages": []
+  },
+  {
+   "n": 42,
+   "said_zh": "然后我改一个地方。",
+   "wishes": [
+    "W25"
+   ],
+   "design_zh": [
+    "月洞门、彩画藻井、红柱金饰、博古架、隔扇花窗、福海楼阁壁画、十二生肖钟"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "按孩子最后改的来"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": [],
+   "change_note": {
+    "kind": "改口",
+    "to": 43,
+    "note_zh": "下一句就是改的地方。"
+   }
+  },
+  {
+   "n": 43,
+   "said_zh": "我的房间不要绿色系的了，就要非常就是就像圆明园一样的那种感觉。",
+   "wishes": [
+    "W25"
+   ],
+   "design_zh": [
+    "月洞门、彩画藻井、红柱金饰、博古架、隔扇花窗、福海楼阁壁画、十二生肖钟"
+   ],
+   "change": [
+    "保留"
+   ],
+   "why_zh": [
+    "按孩子最后改的来"
+   ],
+   "panos": [],
+   "panos_coming": [
+    "P61"
+   ],
+   "renders": [],
+   "plans": [
+    {
+     "level": "F2",
+     "title": "二层"
+    }
+   ],
+   "pages": [],
+   "change_note": {
+    "kind": "改成",
+    "to": 31,
+    "note_zh": "这句改掉了前面说的「绿色系」，我们照这句做。"
+   }
+  }
+ ]
+}

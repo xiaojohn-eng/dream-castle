@@ -1,0 +1,1818 @@
+{
+ "version": "2026-12-24",
+ "generator": "web/scripts/build_media.py",
+ "contract": "媒体清单约定 + 数据约定-v2",
+ "media_plan_sha8": "13121810",
+ "tour_route": [
+  "P15",
+  "P17",
+  "P36"
+ ],
+ "elevator_stops": {
+  "F1": "P11",
+  "F2": "P30",
+  "RF": "P70"
+ },
+ "tour_mobile_mb": {
+  "值": 22.3,
+  "要求": 25,
+  "算法_zh": "页面代码 0.4 + 首页图 0.4 + 27 站全景手机档 ×450 KB + 27 段音频 ×300 KB + 热点缩略图 44 张 ×40 KB，按上限、MB=1024 KB"
+ },
+ "panos": [
+  {
+   "id": "P40",
+   "name_zh": "前庭东·去停车场",
+   "pos": [
+    34,
+    -40,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P41"
+   ],
+   "heading_deg": 289.4,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [
+     "C01"
+    ],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P41",
+   "name_zh": "停车场",
+   "pos": [
+    64,
+    -56,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P40"
+   ],
+   "heading_deg": 298.1,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P42",
+   "name_zh": "花园平台（客厅外）",
+   "pos": [
+    0,
+    31,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P50"
+   ],
+   "heading_deg": 180.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P46",
+   "name_zh": "白桦林萤火虫步道（夜）",
+   "pos": [
+    0,
+    118,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [],
+   "heading_deg": 180.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P47",
+   "name_zh": "去锦鲤池",
+   "pos": [
+    26,
+    94,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P48"
+   ],
+   "heading_deg": 265.6,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P48",
+   "name_zh": "锦鲤池桥上",
+   "pos": [
+    52,
+    93,
+    2.0
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P47",
+    "P49",
+    "P58"
+   ],
+   "heading_deg": 272.2,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P49",
+   "name_zh": "迷宫中心",
+   "pos": [
+    60,
+    55,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P48",
+    "P56"
+   ],
+   "heading_deg": 348.1,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P56",
+   "name_zh": "迷宫和蝴蝶花园之间",
+   "pos": [
+    84,
+    55,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P49",
+    "P57"
+   ],
+   "heading_deg": 270.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P57",
+   "name_zh": "蝴蝶屋",
+   "pos": [
+    106,
+    55,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P56",
+    "P58"
+   ],
+   "heading_deg": 270.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P58",
+   "name_zh": "果园入口",
+   "pos": [
+    88,
+    84,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P57",
+    "P48",
+    "P59"
+   ],
+   "heading_deg": 148.2,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P59",
+   "name_zh": "树屋",
+   "pos": [
+    100,
+    110,
+    4.2
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P58"
+   ],
+   "heading_deg": 204.8,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P50",
+   "name_zh": "宠物院边",
+   "pos": [
+    -30,
+    32,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P42",
+    "P51"
+   ],
+   "heading_deg": 91.9,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P51",
+   "name_zh": "去动物园",
+   "pos": [
+    -30,
+    58,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [
+    "P50"
+   ],
+   "heading_deg": 111.8,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P53",
+   "name_zh": "喂食平台",
+   "pos": [
+    -56,
+    108,
+    1.8
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [],
+   "heading_deg": 159.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P54",
+   "name_zh": "园内十字路口",
+   "pos": [
+    -70,
+    82,
+    1.6
+   ],
+   "room": "outdoor",
+   "level": "SITE",
+   "links": [],
+   "heading_deg": 90.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P13",
+   "name_zh": "早餐圆厅",
+   "pos": [
+    23.81,
+    0.19,
+    1.75
+   ],
+   "room": "F1_TSE",
+   "level": "F1",
+   "links": [],
+   "heading_deg": 297.1,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [
+     "C10"
+    ],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P15",
+   "name_zh": "厨房",
+   "pos": [
+    19.5,
+    13.75,
+    1.75
+   ],
+   "room": "F1_KITCHEN",
+   "level": "F1",
+   "links": [],
+   "heading_deg": 259.8,
+   "files": {
+    "m": "media/pano/P15.m.dd427746.jpg",
+    "thumb": "media/pano/P15.thumb.69802375.jpg"
+   },
+   "bytes": {
+    "m": 167684,
+    "thumb": 13321
+   },
+   "status": "final",
+   "on_tour": true,
+   "tour_order": 11,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": "T11"
+   }
+  },
+  {
+   "id": "P17",
+   "name_zh": "室内小森林宠物角",
+   "pos": [
+    -18.5,
+    15.5,
+    1.75
+   ],
+   "room": "F1_PETS",
+   "level": "F1",
+   "links": [],
+   "heading_deg": 239.0,
+   "files": {
+    "m": "media/pano/P17.m.49a8eebf.jpg",
+    "thumb": "media/pano/P17.thumb.32f65676.jpg"
+   },
+   "bytes": {
+    "m": 242156,
+    "thumb": 17804
+   },
+   "status": "final",
+   "on_tour": true,
+   "tour_order": 13,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [
+     "C11",
+     "C19"
+    ],
+    "model": true,
+    "tour": "T13"
+   }
+  },
+  {
+   "id": "P21",
+   "name_zh": "家庭影音室",
+   "pos": [
+    -16.872,
+    21.756,
+    1.75
+   ],
+   "room": "F1_MEDIA",
+   "level": "F1",
+   "links": [
+    "P22"
+   ],
+   "heading_deg": 89.2,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [
+     "C17"
+    ],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P22",
+   "name_zh": "故事塔",
+   "pos": [
+    -23.81,
+    24.81,
+    1.75
+   ],
+   "room": "F1_TNW",
+   "level": "F1",
+   "links": [
+    "P21"
+   ],
+   "heading_deg": 113.8,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P31",
+   "name_zh": "东走廊",
+   "pos": [
+    15.5,
+    12.0,
+    6.55
+   ],
+   "room": "F2_CORR_E",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 248.5,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P61",
+   "name_zh": "藏宝阁塔",
+   "pos": [
+    23.81,
+    0.19,
+    6.55
+   ],
+   "room": "F2_KID_TOWER",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 331.6,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P33",
+   "name_zh": "外公外婆房",
+   "pos": [
+    9.5,
+    3.25,
+    6.55
+   ],
+   "room": "F2_GP1",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 285.6,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P34",
+   "name_zh": "爷爷奶奶房",
+   "pos": [
+    9.25,
+    21.3,
+    6.55
+   ],
+   "room": "F2_GP2",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 211.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P36",
+   "name_zh": "琴房",
+   "pos": [
+    -11.5,
+    5.5,
+    6.55
+   ],
+   "room": "F2_PIANO",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 203.2,
+   "files": {
+    "m": "media/pano/P36.m.8a413764.jpg",
+    "thumb": "media/pano/P36.thumb.32a719d6.jpg"
+   },
+   "bytes": {
+    "m": 147824,
+    "thumb": 12685
+   },
+   "status": "final",
+   "on_tour": true,
+   "tour_order": 19,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": "S_F2_PIANO",
+    "splat_planned": "S_F2_PIANO",
+    "video": null,
+    "renders": [
+     "C14"
+    ],
+    "model": true,
+    "tour": "T19"
+   }
+  },
+  {
+   "id": "P37",
+   "name_zh": "西走廊",
+   "pos": [
+    -15.5,
+    12.0,
+    6.55
+   ],
+   "room": "F2_CORR_W",
+   "level": "F2",
+   "links": [
+    "P64"
+   ],
+   "heading_deg": 111.5,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P64",
+   "name_zh": "画室",
+   "pos": [
+    -19.636,
+    6.106,
+    6.55
+   ],
+   "room": "F2_ART",
+   "level": "F2",
+   "links": [
+    "P37",
+    "P66"
+   ],
+   "heading_deg": 212.9,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": "S_F2_ART",
+    "video": null,
+    "renders": [
+     "C15"
+    ],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P66",
+   "name_zh": "滑梯出发台",
+   "pos": [
+    -23.81,
+    0.19,
+    6.55
+   ],
+   "room": "F2_TSW",
+   "level": "F2",
+   "links": [
+    "P64"
+   ],
+   "heading_deg": 35.2,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P67",
+   "name_zh": "雨林瀑布塔",
+   "pos": [
+    -23.81,
+    24.81,
+    6.55
+   ],
+   "room": "F2_TNW",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 135.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P38",
+   "name_zh": "积木手工室",
+   "pos": [
+    -9.5,
+    23.0,
+    6.55
+   ],
+   "room": "F2_CRAFT",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 150.9,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P39",
+   "name_zh": "二楼后起居角",
+   "pos": [
+    -0.0,
+    22.0,
+    6.55
+   ],
+   "room": "F2_REAR",
+   "level": "F2",
+   "links": [],
+   "heading_deg": 180.0,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 2,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  },
+  {
+   "id": "P72",
+   "name_zh": "门楼塔顶观星台",
+   "pos": [
+    0,
+    1.9,
+    19.6
+   ],
+   "room": "RF_GATE",
+   "level": "RF",
+   "links": [],
+   "heading_deg": 312.3,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "on_tour": false,
+   "tour_order": null,
+   "button_zh": null,
+   "video": null,
+   "priority": 1,
+   "buttons": {
+    "splat": null,
+    "splat_planned": null,
+    "video": null,
+    "renders": [],
+    "model": true,
+    "tour": null
+   }
+  }
+ ],
+ "renders": [
+  {
+   "id": "C01",
+   "camera": "C01",
+   "name_zh": "大门进来看城堡与喷泉",
+   "desc_zh": "白天",
+   "time": "day",
+   "files": {
+    "d": "media/render/C01.d.8bbddd1d.jpg",
+    "m": "media/render/C01.m.7d8b8034.jpg",
+    "thumb": "media/render/C01.thumb.d4a8511a.jpg"
+   },
+   "bytes": {
+    "d": 350191,
+    "m": 182986,
+    "thumb": 25102
+   },
+   "status": "final",
+   "pano": "P40",
+   "hero": true
+  },
+  {
+   "id": "C10",
+   "camera": "C10",
+   "name_zh": "餐厅与厨房",
+   "desc_zh": "白天",
+   "time": "day",
+   "files": {
+    "m": "media/render/C10.s.be6905b6.jpg",
+    "thumb": "media/render/C10.thumb.d989cb1d.jpg"
+   },
+   "bytes": {
+    "m": 59162,
+    "thumb": 16179
+   },
+   "status": "sample",
+   "pano": "P13",
+   "hero": false
+  },
+  {
+   "id": "C11",
+   "camera": "C11",
+   "name_zh": "儿童打闹区",
+   "desc_zh": "白天",
+   "time": "day",
+   "files": {
+    "m": "media/render/C11.s.ab6df7ae.jpg",
+    "thumb": "media/render/C11.thumb.0db12ab0.jpg"
+   },
+   "bytes": {
+    "m": 58807,
+    "thumb": 17083
+   },
+   "status": "sample",
+   "pano": "P17",
+   "hero": false
+  },
+  {
+   "id": "C14",
+   "camera": "C14",
+   "name_zh": "琴房",
+   "desc_zh": "白天",
+   "time": "day",
+   "files": {
+    "m": "media/render/C14.s.6b2c6560.jpg",
+    "thumb": "media/render/C14.thumb.84f3c03a.jpg"
+   },
+   "bytes": {
+    "m": 55955,
+    "thumb": 15660
+   },
+   "status": "sample",
+   "pano": "P36",
+   "hero": false
+  },
+  {
+   "id": "C15",
+   "camera": "C15",
+   "name_zh": "画室",
+   "desc_zh": "白天",
+   "time": "day",
+   "files": {
+    "m": "media/render/C15.s.411b0d7e.jpg",
+    "thumb": "media/render/C15.thumb.4745b968.jpg"
+   },
+   "bytes": {
+    "m": 43088,
+    "thumb": 12317
+   },
+   "status": "sample",
+   "pano": "P64",
+   "hero": false
+  },
+  {
+   "id": "C17",
+   "camera": "C17",
+   "name_zh": "客厅",
+   "desc_zh": "白天",
+   "time": "day",
+   "files": {
+    "m": "media/render/C17.s.d70edcf0.jpg",
+    "thumb": "media/render/C17.thumb.53a52d3a.jpg"
+   },
+   "bytes": {
+    "m": 63796,
+    "thumb": 17795
+   },
+   "status": "sample",
+   "pano": "P21",
+   "hero": false
+  },
+  {
+   "id": "C19",
+   "camera": "C19",
+   "name_zh": "室内小森林宠物角",
+   "desc_zh": "白天",
+   "time": "day",
+   "files": {
+    "m": "media/render/C19.s.91a7a2c5.jpg",
+    "thumb": "media/render/C19.thumb.780d23be.jpg"
+   },
+   "bytes": {
+    "m": 71170,
+    "thumb": 19479
+   },
+   "status": "sample",
+   "pano": "P17",
+   "hero": false
+  }
+ ],
+ "videos": [
+  {
+   "id": "V_GATE",
+   "name_zh": "首页·推开大铁门",
+   "seconds": 3,
+   "pano": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "where": [
+    "gallery",
+    "home"
+   ]
+  },
+  {
+   "id": "V_COASTER",
+   "name_zh": "过山车首降精华",
+   "seconds": 12,
+   "pano": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "where": [
+    "gallery"
+   ]
+  },
+  {
+   "id": "V_ATR",
+   "name_zh": "玻璃楼梯和透明电梯绕看",
+   "seconds": 8,
+   "pano": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "where": [
+    "gallery"
+   ]
+  },
+  {
+   "id": "V_RAIN",
+   "name_zh": "雨林房：低头走过玻璃地板",
+   "seconds": 8,
+   "pano": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "where": [
+    "gallery"
+   ]
+  },
+  {
+   "id": "V_ROOF_POOL",
+   "name_zh": "屋顶无边泳池绕看",
+   "seconds": 8,
+   "pano": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "where": [
+    "gallery"
+   ]
+  }
+ ],
+ "splats": [
+  {
+   "id": "S_F1_PLAY",
+   "name_zh": "儿童打闹区",
+   "room": "F1_PLAY",
+   "pano": null,
+   "start_camera": {
+    "pos": [
+     -15.07,
+     6.27,
+     1.75
+    ],
+    "target": [
+     -20,
+     3,
+     1.5
+    ]
+   },
+   "walk_box": [
+    -18.07,
+    3.27,
+    -12.07,
+    9.27
+   ],
+   "eye_z": 1.75,
+   "wait_note_zh": null,
+   "files": {
+    "m": "media/splat/S_F1_PLAY.m.61d701e8.spz",
+    "d": "media/splat/S_F1_PLAY.d.30035d05.spz"
+   },
+   "bytes": {
+    "m": 3787665,
+    "d": 7887056
+   },
+   "status": "final",
+   "walk": null,
+   "room_poly": [
+    [
+     -24.0,
+     12.0
+    ],
+    [
+     -24.0,
+     3.5
+    ],
+    [
+     -20.5,
+     3.5
+    ],
+    [
+     -20.5,
+     0.0
+    ],
+    [
+     -7.0,
+     0.0
+    ],
+    [
+     -7.0,
+     12.0
+    ]
+   ]
+  },
+  {
+   "id": "S_F1_DINING",
+   "name_zh": "餐厅",
+   "room": "F1_DINING",
+   "pano": null,
+   "start_camera": {
+    "pos": [
+     14.91,
+     4.74,
+     1.75
+    ],
+    "target": [
+     20,
+     12,
+     1.5
+    ]
+   },
+   "walk_box": [
+    11.91,
+    1.74,
+    17.91,
+    7.74
+   ],
+   "eye_z": 1.75,
+   "wait_note_zh": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "walk": null,
+   "room_poly": [
+    [
+     7.0,
+     0.0
+    ],
+    [
+     20.5,
+     0.0
+    ],
+    [
+     20.5,
+     3.5
+    ],
+    [
+     24.0,
+     3.5
+    ],
+    [
+     24.0,
+     9.0
+    ],
+    [
+     7.0,
+     9.0
+    ]
+   ]
+  },
+  {
+   "id": "S_F2_PIANO",
+   "name_zh": "琴房",
+   "room": "F2_PIANO",
+   "pano": "P36",
+   "start_camera": {
+    "pos": [
+     -11.5,
+     5.5,
+     6.55
+    ],
+    "target": [
+     -13,
+     2,
+     6
+    ]
+   },
+   "walk_box": [
+    -14.5,
+    2.5,
+    -8.5,
+    8.5
+   ],
+   "eye_z": 6.55,
+   "wait_note_zh": null,
+   "files": {
+    "m": "media/splat/S_F2_PIANO.m.145e2082.spz",
+    "d": "media/splat/S_F2_PIANO.d.b46d4a1b.spz"
+   },
+   "bytes": {
+    "m": 3726662,
+    "d": 7247073
+   },
+   "status": "final",
+   "walk": null,
+   "room_poly": [
+    [
+     -7.0,
+     0.0
+    ],
+    [
+     -7.0,
+     11.0
+    ],
+    [
+     -16.0,
+     11.0
+    ],
+    [
+     -16.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "S_F2_ART",
+   "name_zh": "画室",
+   "room": "F2_ART",
+   "pano": "P64",
+   "start_camera": {
+    "pos": [
+     -19.64,
+     6.11,
+     6.55
+    ],
+    "target": [
+     -21,
+     4,
+     6
+    ]
+   },
+   "walk_box": [
+    -22.64,
+    3.11,
+    -16.64,
+    9.11
+   ],
+   "eye_z": 6.55,
+   "wait_note_zh": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "walk": null,
+   "room_poly": [
+    [
+     -24.0,
+     11.0
+    ],
+    [
+     -24.0,
+     3.5
+    ],
+    [
+     -20.5,
+     3.5
+    ],
+    [
+     -20.5,
+     0.0
+    ],
+    [
+     -16.0,
+     0.0
+    ],
+    [
+     -16.0,
+     11.0
+    ]
+   ]
+  },
+  {
+   "id": "S_F1_LIVING",
+   "name_zh": "客厅（花园大沙龙）",
+   "room": "F1_LIVING",
+   "pano": null,
+   "start_camera": {
+    "pos": [
+     -0.0,
+     22.0,
+     1.75
+    ],
+    "target": [
+     6,
+     23,
+     1.5
+    ]
+   },
+   "walk_box": [
+    -3.0,
+    19.6,
+    3.0,
+    24.4
+   ],
+   "eye_z": 1.75,
+   "wait_note_zh": null,
+   "files": {},
+   "bytes": {},
+   "status": "missing",
+   "walk": null,
+   "room_poly": [
+    [
+     11.5,
+     19.0
+    ],
+    [
+     11.5,
+     25.0
+    ],
+    [
+     -11.5,
+     25.0
+    ],
+    [
+     -11.5,
+     19.0
+    ]
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "id": "T11",
+   "order": 11,
+   "pano": "P15",
+   "name_zh": "厨房",
+   "audio": null,
+   "bytes": 0,
+   "subtitle_zh": "厨房连着餐厅，做好饭端过去只要几步。",
+   "subtitle_status": "草稿（导览词还在写）",
+   "seconds": 12,
+   "next": "T13"
+  },
+  {
+   "id": "T13",
+   "order": 13,
+   "pano": "P17",
+   "name_zh": "室内小森林",
+   "audio": null,
+   "bytes": 0,
+   "subtitle_zh": "屋里也有一片绿：小森林和宠物角，猫猫狗狗住这里。",
+   "subtitle_status": "草稿（导览词还在写）",
+   "seconds": 12,
+   "next": "T19"
+  },
+  {
+   "id": "T19",
+   "order": 19,
+   "pano": "P36",
+   "name_zh": "琴房",
+   "audio": null,
+   "bytes": 0,
+   "subtitle_zh": "「左手边是什么琴房啊，画室啊什么的。」",
+   "subtitle_status": "草稿（导览词还在写）",
+   "seconds": 12,
+   "next": null
+  }
+ ],
+ "hidden": [
+  {
+   "id": "P65",
+   "kind": "pano",
+   "name_zh": "雨林玻璃地板房",
+   "pano": null
+  },
+  {
+   "id": "C16",
+   "kind": "render",
+   "name_zh": "雨林玻璃地板房",
+   "pano": null
+  },
+  {
+   "id": "P06",
+   "kind": "pano",
+   "name_zh": "前庭西·去游乐场",
+   "pano": null
+  },
+  {
+   "id": "P05",
+   "kind": "pano",
+   "name_zh": "正门前落客广场",
+   "pano": null
+  },
+  {
+   "id": "C08",
+   "kind": "render",
+   "name_zh": "城堡夜景",
+   "pano": null
+  },
+  {
+   "id": "C02",
+   "kind": "render",
+   "name_zh": "鸟瞰全景",
+   "pano": null
+  },
+  {
+   "id": "P04",
+   "kind": "pano",
+   "name_zh": "喷泉北·前庭",
+   "pano": null
+  },
+  {
+   "id": "P07",
+   "kind": "pano",
+   "name_zh": "过山车站台",
+   "pano": null
+  },
+  {
+   "id": "C04",
+   "kind": "render",
+   "name_zh": "游乐场小过山车",
+   "pano": null
+  },
+  {
+   "id": "C22",
+   "kind": "render",
+   "name_zh": "过山车车上视角（首降顶点）",
+   "pano": null
+  },
+  {
+   "id": "C18",
+   "kind": "render",
+   "name_zh": "城堡后立面与大花园（鸟瞰）",
+   "pano": null
+  },
+  {
+   "id": "P03",
+   "kind": "pano",
+   "name_zh": "喷泉南",
+   "pano": null
+  },
+  {
+   "id": "C03",
+   "kind": "render",
+   "name_zh": "喷泉与法式花坛",
+   "pano": null
+  },
+  {
+   "id": "P01",
+   "kind": "pano",
+   "name_zh": "大门外",
+   "pano": null
+  },
+  {
+   "id": "C21",
+   "kind": "render",
+   "name_zh": "门外看大铁门和白砖围墙",
+   "pano": null
+  },
+  {
+   "id": "P02",
+   "kind": "pano",
+   "name_zh": "大铁门内·林荫道",
+   "pano": null
+  },
+  {
+   "id": "C09B",
+   "kind": "render",
+   "name_zh": "二楼回廊俯看花柱",
+   "pano": null
+  },
+  {
+   "id": "P14",
+   "kind": "pano",
+   "name_zh": "儿童打闹区",
+   "pano": null
+  },
+  {
+   "id": "P70",
+   "kind": "pano",
+   "name_zh": "屋顶玻璃亭",
+   "pano": null
+  },
+  {
+   "id": "P20",
+   "kind": "pano",
+   "name_zh": "客厅",
+   "pano": null
+  },
+  {
+   "id": "C07",
+   "kind": "render",
+   "name_zh": "屋顶无边泳池·黄昏",
+   "pano": null
+  },
+  {
+   "id": "P10",
+   "kind": "pano",
+   "name_zh": "玄关门厅",
+   "pano": null
+  },
+  {
+   "id": "P12",
+   "kind": "pano",
+   "name_zh": "餐厅",
+   "pano": null
+  },
+  {
+   "id": "C09",
+   "kind": "render",
+   "name_zh": "中庭玻璃楼梯与透明电梯",
+   "pano": null
+  },
+  {
+   "id": "P71",
+   "kind": "pano",
+   "name_zh": "屋顶无边泳池南岸",
+   "pano": null
+  },
+  {
+   "id": "P30",
+   "kind": "pano",
+   "name_zh": "二楼环廊",
+   "pano": null
+  },
+  {
+   "id": "P11",
+   "kind": "pano",
+   "name_zh": "中庭圆厅",
+   "pano": null
+  },
+  {
+   "id": "P52",
+   "kind": "pano",
+   "name_zh": "动物园大门",
+   "pano": null
+  },
+  {
+   "id": "C06",
+   "kind": "render",
+   "name_zh": "有鱼的大泳池",
+   "pano": null
+  },
+  {
+   "id": "C05",
+   "kind": "render",
+   "name_zh": "小动物园·梅花鹿",
+   "pano": null
+  },
+  {
+   "id": "P55",
+   "kind": "pano",
+   "name_zh": "梅花鹿园边",
+   "pano": null
+  },
+  {
+   "id": "P44",
+   "kind": "pano",
+   "name_zh": "有鱼的大泳池南岸",
+   "pano": null
+  },
+  {
+   "id": "C05B",
+   "kind": "render",
+   "name_zh": "小动物园·羊驼",
+   "pano": null
+  },
+  {
+   "id": "P45",
+   "kind": "pano",
+   "name_zh": "玫瑰花境",
+   "pano": null
+  },
+  {
+   "id": "P43",
+   "kind": "pano",
+   "name_zh": "后草坪回看城堡",
+   "pano": null
+  },
+  {
+   "id": "P60",
+   "kind": "pano",
+   "name_zh": "羊驼草场",
+   "pano": null
+  },
+  {
+   "id": "C20",
+   "kind": "render",
+   "name_zh": "水下看鱼",
+   "pano": null
+  },
+  {
+   "id": "C07B",
+   "kind": "render",
+   "name_zh": "池里看无边和大花园",
+   "pano": null
+  },
+  {
+   "id": "S_F2_MASTER",
+   "kind": "splat",
+   "name_zh": "爸爸妈妈主卧",
+   "pano": null
+  },
+  {
+   "id": "C13",
+   "kind": "render",
+   "name_zh": "爸爸妈妈主卧",
+   "pano": null
+  },
+  {
+   "id": "P35",
+   "kind": "pano",
+   "name_zh": "爸爸妈妈主卧",
+   "pano": null
+  },
+  {
+   "id": "P63",
+   "kind": "pano",
+   "name_zh": "妹妹房",
+   "pano": null
+  },
+  {
+   "id": "C13B",
+   "kind": "render",
+   "name_zh": "妹妹房",
+   "pano": null
+  },
+  {
+   "id": "C12",
+   "kind": "render",
+   "name_zh": "小设计师的圆明园房·进门第一眼",
+   "pano": null
+  },
+  {
+   "id": "C12B",
+   "kind": "render",
+   "name_zh": "圆明园房·从窗边回看",
+   "pano": null
+  },
+  {
+   "id": "P32",
+   "kind": "pano",
+   "name_zh": "小设计师的圆明园房",
+   "pano": null
+  },
+  {
+   "id": "S_KID",
+   "kind": "splat",
+   "name_zh": "小设计师的圆明园房",
+   "pano": null
+  }
+ ]
+}

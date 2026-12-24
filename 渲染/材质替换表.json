@@ -1,0 +1,183 @@
+{
+ "版本": 4,
+ "写于": "2026-，出图",
+ "说明": "材质名 -> 新材质。出图载块后照表换（出图/脚本/连出.py 的 换材质()），合装压缩也照它换贴图。只改出图场景副本和压缩产物，不改 blender/out/ 源文件。match 里的条件是「或」：材质名含其一，或材质里任一张贴图文件名含其一。scope 限定只换哪些物体的槽位：同一材质室外也在用（如石板铺地用于喷泉广场），只换范围内物体的槽，不改共享材质本身。",
+ "rules": [
+  {
+   "id": "H21_室内石砖",
+   "来由": "室内防滑石材地面用了室外粗毛面石板/弹石贴图（F1A 厨房、F1C 客卫等），像室外路面",
+   "match": {
+    "material_name_contains": [
+     "石板铺地",
+     "防滑石材",
+     "弹石"
+    ],
+    "texture_contains": [
+     "rock_tile_floor",
+     "cobblestone_floor_08"
+    ]
+   },
+   "scope": {
+    "blocks": [
+     "ATR",
+     "F1A",
+     "F1B",
+     "F1C",
+     "F2L",
+     "F2RA",
+     "F2RB",
+     "KID",
+     "RAIN"
+    ],
+    "or_room_prefix": [
+     "F1_",
+     "F2_"
+    ],
+    "or_label_contains": [
+     "更衣间",
+     "钟房",
+     "卫生间",
+     "浴室",
+     "厨房",
+     "门厅",
+     "室内"
+    ]
+   },
+   "new": {
+    "名": "渲染_室内哑光石砖",
+    "库材质": "大理石拼花_灰白",
+    "贴图": "assets/textures/floor_tiles_06/",
+    "粗糙度下限": 0.38,
+    "说明": "灰白大理石拼花地砖，提粗糙度做哑光，细缝；库里没有纯 60×60 素砖，这张最近"
+   },
+   "web": {
+    "换贴图": {
+     "rock_tile_floor_color.jpg": "assets/textures/floor_tiles_06/floor_tiles_06_color.jpg",
+     "rock_tile_floor_normal_gl.jpg": "assets/textures/floor_tiles_06/floor_tiles_06_normal_gl.jpg",
+     "rock_tile_floor_rough.jpg": "assets/textures/floor_tiles_06/floor_tiles_06_rough.jpg",
+     "cobblestone_floor_08_color.jpg": "assets/textures/floor_tiles_06/floor_tiles_06_color.jpg",
+     "cobblestone_floor_08_normal_gl.jpg": "assets/textures/floor_tiles_06/floor_tiles_06_normal_gl.jpg",
+     "cobblestone_floor_08_rough.jpg": "assets/textures/floor_tiles_06/floor_tiles_06_rough.jpg"
+    },
+    "粗糙度下限": 0.38,
+    "范围同上": true
+   }
+  },
+  {
+   "id": "H24_草坪",
+   "来由": "各块草坪平绿、太艳，近看像塑料",
+   "match": {
+    "material_name_contains": [
+     "草坪",
+     "草地"
+    ],
+    "texture_contains": [
+     "Grass001"
+    ]
+   },
+   "scope": {
+    "all": true
+   },
+   "new": {
+    "名": "原材质加改（打 h24 标）",
+    "贴图": "assets/textures/Grass001/（扫描草地，原样保留）",
+    "位移": {
+     "图": "Grass001_disp.jpg",
+     "高度_m": 0.03,
+     "做法": "凹凸（BUMP），同一套 UV"
+    },
+    "枯黄混色": {
+     "颜色": [
+      0.36,
+      0.31,
+      0.15
+     ],
+     "最多": 0.35,
+     "噪声尺度": 0.12,
+     "说明": "6–10 m 一片"
+    },
+    "饱和度": 0.85,
+    "近处细草": "共用场景件：出图/build/共用/草地块.npz（全场草坪贴地网格，一次铺好），每张按机位裁 15–60 m，全景铺一整圈"
+   },
+   "web": {
+    "饱和度": 0.85,
+    "枯黄混色": {
+     "颜色": [
+      0.36,
+      0.31,
+      0.15
+     ],
+     "最多": 0.2,
+     "说明": "网页没有噪声节点，可烘进底色贴图或用顶点色"
+    },
+    "立体草簇": "不放"
+   }
+  },
+  {
+   "id": "H24_稀疏草簇",
+   "来由": "稀疏立体草簇像一撮撮塑料毛",
+   "match": {
+    "object_name_contains": [
+     "_草丛"
+    ],
+    "mesh_name_contains": [
+     "LIB_grass_clump"
+    ],
+    "最大尺寸_m": 1.5,
+    "排除名含": [
+     "薰衣草",
+     "花",
+     "叶丛",
+     "芦苇",
+     "竹"
+    ]
+   },
+   "scope": {
+    "all": true
+   },
+   "action": "不渲染（出图）/ 不导出（网页）",
+   "例外": "花坛里的「叶丛」保留",
+   "改": "第 2 版：第 1 版认「草丛」在 P71 批藏了 32549 个，怕把「薰衣草丛」等花草也藏了；改认「_草丛」并加排除词"
+  },
+  {
+   "id": "FTN_岩石盒投影",
+   "来由": "FTN v6b 大石头 UV 交界有拉丝，近看得见（qa/modules/FTN/石头近景_v6b.png）",
+   "match": {
+    "material_name_contains": [
+     "岩石_青苔"
+    ],
+    "texture_contains": [
+     "mossy_rock"
+    ]
+   },
+   "scope": {
+    "all": true
+   },
+   "action": "盒投影",
+   "new": {
+    "做法": "材质里每张贴图改三向（盒）投影，混合 0.25；坐标从 UV 改成物体坐标，仍过原来的缩放节点（按 size_m 每米多少张）",
+    "混合": 0.25,
+    "坐标": "Object"
+   },
+   "web": "照旧用 UV，不换"
+  },
+  {
+   "id": "暗房_透影",
+   "来由": "查暗房（渲染/暗房诊断.md）：窗是窗框加玻璃一体的网格，render_preset.glass_no_shadow 只关「全是透射材质」的物体，所以窗玻璃一直挡阴影射线，天光进不来；画室 5 盏吊灯的点光源被「F2L_灯罩」四面包住，光出不来",
+   "match": {
+    "透射材质": true,
+    "material_name_contains": [
+     "灯罩"
+    ]
+   },
+   "scope": {
+    "all": true
+   },
+   "action": "透影",
+   "new": {
+    "做法": "材质输出前加一层：光线路径「是阴影射线」时换成透明 BSDF。相机和反射照旧看到玻璃、灯罩；只是不再挡光。不加任何灯"
+   },
+   "web": "不涉及（网页用烘焙光照，烘焙也要照这条处理玻璃和灯罩，见暗房诊断）"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+/* 大图没到时先露这层底色（天、城堡、草地的颜色），图到了再淡进来 */
+.hero-bg { background: linear-gradient(180deg, #7ea3c4 0%, #b9b39c 58%, #6f7b55 100%); }
+.hero-bg img { opacity: 0; transition: opacity .6s; }
+.hero-bg img.on { opacity: 1; }
+/* 直接打开别的页（书签）时，首页那段先不露 */
+.sub #app > .hero { display: none; }
+/* 首页的「进城堡玩」大钮。孩子不识字也认得：八个小人的图，加一个大三角 */
+.hero-acts { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 20px; }
+.play-btn { display: block; width: min(440px, 100%); box-sizing: border-box; border: 4px solid #fff; border-radius: 26px; overflow: hidden; background: #ffc93c; color: #3a2410; text-decoration: none; box-shadow: 0 10px 30px rgba(0, 0, 0, .38); -webkit-tap-highlight-color: transparent; transition: transform .15s; }
+.play-btn:hover { transform: translateY(-2px); }
+.play-btn:active { transform: scale(.97); }
+.play-btn:focus-visible { outline: 4px solid #2a62ab; outline-offset: 3px; }
+.play-btn img { display: block; width: 100%; height: auto; aspect-ratio: 840 / 237; background: #ffe3a0; } /* 合影没到时先占好地方，钮和字不会跳 */
+.play-btn span { display: flex; align-items: center; justify-content: center; gap: 14px; min-height: 76px; font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: .06em; }
+.play-btn svg { width: 46px; height: 46px; flex: none; }
+.hero .hero-acts .btn.primary { min-height: 48px; box-sizing: border-box; }
+.site-nav a.nav-play { background: #ffc93c; color: #3a2410; font-weight: 700; }
+.site-nav a.nav-play:hover { background: #ffd769; }
+.entries { grid-template-columns: repeat(4, 1fr); }
+.entries .entry:first-child { grid-column: span 2; }
+.entry.play { background: #ffe9ae; border-color: #f2c75c; }
+.entry.play span { color: #6a4d20; }
+.entry.play .go { display: flex; flex-direction: column; gap: 6px; color: inherit; text-decoration: none; }
+.entry.play .go::after { content: ""; position: absolute; inset: 0; border-radius: inherit; } /* 整张卡片都点得到「一起玩」 */
+.entry.play { position: relative; }
+.entry .how-to { position: relative; z-index: 1; align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; margin-top: 6px; padding: 6px 22px; border-radius: 24px; background: #fff; border: 2px solid #e0a92e; color: #3a2410; font-size: 20px; font-weight: 700; text-decoration: none; }
+.entry .how-to:focus-visible, .entry.play .go:focus-visible { outline: 3px solid #2a62ab; outline-offset: 2px; }
+@media (max-width: 960px) { .entries { grid-template-columns: repeat(2, 1fr); } }
+/* 手机竖着：字少占一点地方，钮一定在第一屏里 */
+@media (max-width: 600px) { .hero-text { padding-bottom: 44px; } .hero p { margin-bottom: 16px; } .play-btn span { min-height: 68px; font-size: 30px; } }
+@media (max-width: 600px) and (max-height: 600px) { .hero p { display: none; } }
+/* 手机横着：左边字，右边钮 */
+@media (max-height: 520px) and (min-width: 560px) {
+  .hero-text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(270px, 44%); column-gap: 28px; align-items: end; justify-items: start; padding-bottom: 24px; }
+  .hero-text > * { grid-column: 1; }
+  .hero-text > .hero-acts { grid-column: 2; grid-row: 1 / span 3; flex-direction: column; align-items: stretch; width: 100%; gap: 12px; }
+  .hero h1 { font-size: 34px; margin: 8px 0 6px; } .hero p { font-size: 14px; margin: 0; }
+  .play-btn { width: 100%; } .play-btn span { min-height: 60px; font-size: 28px; } .play-btn svg { width: 38px; height: 38px; }
+  .hero .hero-acts .btn.primary { justify-content: center; min-height: 44px; padding: 6px 18px; }
+  .entries { margin-top: 14px; }
+}

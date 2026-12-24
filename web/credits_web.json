@@ -1,0 +1,21 @@
+{
+  "notes_zh": "网页里暂时用到的占位素材。正式效果图和全景图出来后，这些占位图会被替换；若仍保留，以下署名继续有效。",
+  "groups": [
+    {
+      "title_zh": "360° 全景占位图（Poly Haven HDRI 预览图，缩到 1920×960 转 JPG）",
+      "items": [
+        {"name": "Borghese Gardens", "author": "Andreas Mischok", "url": "https://polyhaven.com/a/borghese_gardens", "license": "CC0-1.0", "kind": "HDRI 预览图", "used_for": "室外全景占位 data/panos/_ph_borghese_gardens.jpg"},
+        {"name": "Entrance Hall", "author": "Sergej Majboroda", "url": "https://polyhaven.com/a/entrance_hall", "license": "CC0-1.0", "kind": "HDRI 预览图", "used_for": "门厅全景占位 data/panos/_ph_entrance_hall.jpg"},
+        {"name": "Art Studio", "author": "Oliksiy Yakovlyev", "url": "https://polyhaven.com/a/art_studio", "license": "CC0-1.0", "kind": "HDRI 预览图", "used_for": "房间全景占位 data/panos/_ph_art_studio.jpg"},
+        {"name": "Castel St. Angelo Roof", "author": "Andreas Mischok", "url": "https://polyhaven.com/a/castel_st_angelo_roof", "license": "CC0-1.0", "kind": "HDRI 预览图", "used_for": "屋顶全景占位 data/panos/_ph_castel_st_angelo_roof.jpg"}
+      ]
+    },
+    {
+      "title_zh": "网页自绘",
+      "items": [
+        {"name": "城堡插画（首页与效果图占位）", "author": "本项目网页组", "url": "", "license": "随本项目", "kind": "SVG 插画", "used_for": "首页大图、效果图占位"},
+        {"name": "体块占位模型", "author": "本项目网页组", "url": "", "license": "随本项目", "kind": "程序生成", "used_for": "真模型合装前的三维看房"}
+      ]
+    }
+  ]
+}

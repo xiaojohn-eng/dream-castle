@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+dist/
+dist-game/
+__pycache__/
+*.pyc
+.备料/
+/assets/
+/blender/out/
+/blender/modules/*_tex/
+/烘焙/in/
+/烘焙/out/
+/合装/分区/
+/合装/导出/
+/合装/检查/
+.env
+.env.*

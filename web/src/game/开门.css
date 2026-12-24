@@ -1,0 +1,23 @@
+/* 开门页比 开场.css 多出来的几条：盖在真的开场上面；城堡的图跟着进度从左往右亮出来 */
+.k-open.k-先{position:fixed;z-index:30;transition:opacity .4s}
+.k-先.走{opacity:0;pointer-events:none}
+.k-先 .k-stage .k-full{opacity:0;clip-path:inset(0 calc((1 - var(--p))*100%) 0 0);transition:opacity .6s,clip-path .3s linear}
+.k-先.有图 .k-stage .k-full{opacity:1}
+.k-先 .k-card b{white-space:nowrap}
+.k-先 .k-card b small{margin-left:8px}
+.k-先 .k-bar i{transition:clip-path .3s linear}
+/* 竖着拿的手机（平板、横屏不归这里）：名字、手里拿的、骰子排一行，字跟着屏宽缩；真放不下就折行。那一列钉死在屏宽里，两排八个人才不会被牌子撑出屏 */
+@media (max-aspect-ratio:1/1) and (max-width:560px){
+.k-open .k-pick{grid-template-columns:minmax(0,1fr);padding-top:max(calc(var(--vh)*4.5),30px)}
+.k-open .k-card{flex-wrap:wrap;gap:6px 10px;min-width:0}
+.k-open .k-card b{white-space:nowrap;font-size:clamp(20px,calc(var(--vw)*6.6),44px)}
+.k-open .k-card b small{margin-left:8px;font-size:.7em}
+.k-open .k-dice{gap:6px;min-height:44px;padding:0 10px;font-size:clamp(15px,calc(var(--vw)*4.3),19px)}.k-open .k-dice svg{width:20px;height:20px;flex:none}
+.k-open .k-hero em{font-size:clamp(20px,calc(var(--vw)*6),30px);line-height:1.15;padding:6px 14px;white-space:nowrap;bottom:min(calc(var(--hh)*90%),calc(100% - 38px))}
+}
+/* 横着拿的小手机（宽不到 812）：左边那一栏窄，名字和骰子排不下一行就折成两行，字小一点，不出屏 */
+@media (min-aspect-ratio:1/1) and (max-width:811px) and (max-height:500px){
+.k-open .k-card{flex-wrap:wrap;align-content:center;gap:2px 8px;min-width:0}
+.k-open .k-card b{white-space:nowrap;font-size:22px;line-height:1.2}.k-open .k-card b small{margin-left:8px;font-size:.7em}
+.k-open .k-dice{gap:6px;min-height:44px;padding:0 12px;font-size:16px}.k-open .k-dice svg{width:20px;height:20px;flex:none}
+}

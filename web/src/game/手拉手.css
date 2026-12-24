@@ -1,0 +1,4 @@
+.g-hold{position:absolute;left:50%;top:calc(64% + 46px);transform:translate(-50%,0);background:rgba(58,44,38,.82);color:#fff;border-radius:18px;padding:8px 16px;opacity:0;transition:opacity .15s;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;text-align:center;pointer-events:none}
+.g-hold.on{opacity:1}.g-hold b{background:#ffd678;color:#3a2c26;border-radius:6px;padding:1px 8px;margin-right:7px}
+.touch .g-hold{display:none}
+.g-btns .g.hot{background:rgba(255,170,190,.92);border-color:#fff}

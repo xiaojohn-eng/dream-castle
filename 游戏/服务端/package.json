@@ -1,0 +1,3 @@
+{ "name": "dream-castle-room", "private": true, "version": "1.0.0", "type": "module", "description": "梦想城堡 · 一起玩：房间服务端",
+  "scripts": { "build": "node 打包.mjs", "start": "node server.mjs" },
+  "dependencies": { "ws": "^8.18.0" } }

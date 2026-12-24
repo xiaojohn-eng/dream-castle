@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="theme-color" content="#fbf7f0" />
+  <meta name="robots" content="noindex,nofollow,noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <title>梦想城堡 · 一起玩</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fbf7f0'/%3E%3Cpath d='M6 27V13l3-3 3 3v4h2v-6l2-3 2 3v6h2v-4l3-3 3 3v14z' fill='%23b88a4a'/%3E%3C/svg%3E" />
+  <style>
+    html,body{margin:0;height:100%;background:#fbf7f0}
+    #door{position:fixed;left:0;top:0;right:0;bottom:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;overflow:auto;background:#fbf7f0;color:#3a2c26;text-align:center;font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+    #door[hidden],#door p:empty,#door div:empty{display:none}
+    #door svg{width:92px;height:92px;flex:none;color:#b88a4a}
+    #door b{font-size:28px;line-height:1.35;margin-top:8px}
+    #door p{font-size:18px;line-height:1.6;margin:8px 0 0;max-width:24em}
+    #door div{margin-top:20px}
+    #door a{display:block;min-width:240px;box-sizing:border-box;margin:12px auto 0;padding:16px 24px;border-radius:18px;background:#ffcf4d;color:#3a2410;font-size:22px;font-weight:700;line-height:28px;text-decoration:none}
+    #door a+a{background:#efe5d3}
+    #cut{position:fixed;left:50%;top:12px;top:calc(12px + env(safe-area-inset-top));transform:translateX(-50%);z-index:98;padding:10px 18px;border-radius:20px;background:#fff6dc;box-shadow:0 3px 12px rgba(60,40,20,.3);color:#3a2c26;font:700 17px/1.4 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;white-space:nowrap}
+    #cut[hidden]{display:none}
+    @media (max-height:470px){#door svg{width:56px;height:56px}#door b{font-size:24px}#door div{margin-top:8px}#door a{display:inline-block;margin:8px 6px 0}}
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="door" role="status"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 27V13l3-3 3 3v4h2v-6l2-3 2 3v6h2v-4l3-3 3 3v14z" fill="currentColor"/></svg><b>正在开门…</b><p></p><div></div></div>
+  <div id="cut" role="status" hidden>网断了，连上就接着开门</div>
+  <noscript><p style="padding:24px;font-size:20px">这台机器开不了城堡。<a href="./">回首页</a></p></noscript>
+  <script>
+    // 看门的：只用老写法，旧浏览器也读得懂。开不了三维、断网、代码没到，都给一句人话，不留白屏
+    var castleDoor = (function () {
+      var d = document, box = d.getElementById('door'), app = d.getElementById('app'), cut = d.getElementById('cut'), D = { stop: false, open: false };
+      var SAY = {
+        old: ['这台机器开不了三维城堡', '换一台新一点的手机、平板或电脑，就能进来玩。', false],
+        net: ['没连上', '看看网络，再点一下。', true],
+        bad: ['城堡没打开', '再点一下试试。', true]
+      };
+      function btn(t, href, f) { var a = d.createElement('a'); a.textContent = t; a.href = href; a.onclick = f ? function (e) { e.preventDefault(); f(a); } : function () { again.off = true; }; box.querySelector('div').appendChild(a); }
+      /** 再试一次：苹果那家会记住哪件没拿到，光刷新没用。先把开门要的几包重新取一遍，取齐了、或满 12 秒，再重开 */
+      function again(a) {
+        if (again.on) return; again.on = true; a.textContent = '正在再试…'; try { sessionStorage.removeItem('castle-重开'); } catch (e) { /* 没关系 */ }
+        var L = d.querySelectorAll('link[rel=modulepreload],link[as=style],link[rel=stylesheet],script[src]'), left = L.length, end = false, t = Date.now();
+        function go() { if (!end && !again.off) { end = true; location.reload(); } }
+        function get(u) { if (!end) fetch(u).then(function (r) { if (r.status > 499) throw r; t = Date.now(); if (!r.body || !r.body.getReader) return r.arrayBuffer(); var b = r.body.getReader(); return b.read().then(function n(x) { t = Date.now(); return x.done || b.read().then(n); }); }).then(function () { if (!--left) go(); }, function () { setTimeout(function () { get(u); }, 1000); }); }
+        if (!window.fetch || !left) return go();
+        (function look() { if (Date.now() - t < 12000) setTimeout(look, 500); else go(); })(); for (var i = 0; i < L.length; i++) get(L[i].href || L[i].src);
+      }
+      D.say = function (k) {
+        if (D.stop) return; D.stop = true; var s = SAY[k === 'bad' && navigator.onLine === false ? 'net' : k]; cut.hidden = true;
+        box.querySelector('b').textContent = s[0]; box.querySelector('p').textContent = s[1]; box.querySelector('div').innerHTML = '';
+        if (s[2]) btn('再试一次', location.href, again); btn('走进城堡看看', './#/tour'); btn('回首页', './'); box.hidden = false;
+      };
+      /** 开得了三维吗：现在的三维库只认 WebGL2 */
+      D.can = function () { try { if (/[?&]noweb3d/.test(location.search)) return false; var g = d.createElement('canvas').getContext('webgl2'); if (!g) return false; var x = g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return true; } catch (e) { return false; } };
+      // 开门页一出来，这一页就让开
+      function seen() { if (!D.stop && !D.open && app.firstElementChild) { D.open = true; box.hidden = true; } }
+      if (window.MutationObserver) new MutationObserver(seen).observe(app, { childList: true });
+      addEventListener('error', function (e) { if (D.open) return; var t = e.target; if (t && t.tagName === 'SCRIPT') D.say('net'); else if (e.message && /syntax/i.test(e.message)) D.say('old'); }, true);
+      setTimeout(function () { if (!D.open) D.say('net'); }, 25000);
+      // 开门的半路断了网：说一声。已经在里面玩的，游戏自己会说
+      function line() { cut.hidden = !(navigator.onLine === false && !D.stop && (!D.open || app.querySelector('.k-open'))); }
+      addEventListener('offline', line); addEventListener('online', line); line();
+      // 按返回回首页。从首页来的不用管；直接点邀请链接来的，前面没有首页，头一回点屏幕时垫上一页
+      var from = false, st = history.state; try { from = sessionStorage.getItem('castle-home') === '1'; } catch (e) { /* 没关系 */ }
+      function pad() { ['pointerup', 'click', 'keydown'].forEach(function (k) { removeEventListener(k, pad, true); }); try { var u = location.href; history.replaceState({ castle: 'home' }, '', './'); history.pushState({ castle: 'play' }, '', u); } catch (e) { /* 垫不了就算了 */ } }
+      if (!(from && history.length > 1) && !(st && st.castle === 'play')) ['pointerup', 'click', 'keydown'].forEach(function (k) { addEventListener(k, pad, true); });
+      addEventListener('popstate', function (e) { if (e.state && e.state.castle === 'home') location.reload(); });
+      if (!D.can()) D.say('old');
+      return D;
+    })();
+  </script>
+  <script nomodule>castleDoor.say('old');</script>
+  <script type="module">
+    // 进游戏。邀请链接是 play.html#room=房间号，点开直接进那间房
+    if (!castleDoor.stop) {
+      const params = Object.fromEntries(new URLSearchParams(location.search)), room = location.hash.match(/room=([A-Z0-9]+)/i);
+      if (room) params.room = room[1];
+      import('./src/game/page.js').then((m) => m.mount(document.getElementById('app'), { params })).catch((e) => { console.warn('游戏没打开', e); castleDoor.say('bad'); });
+    }
+  </script>
+</body>
+</html>

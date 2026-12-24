@@ -1,0 +1,30 @@
+{
+  "exists": true,
+  "items": [
+    {
+      "name": "总平面.svg",
+      "title": "总平面",
+      "url": "data/plans/plan_01.svg",
+      "bytes": 446756
+    },
+    {
+      "name": "一层.svg",
+      "title": "一层",
+      "url": "data/plans/plan_02.svg",
+      "bytes": 369104
+    },
+    {
+      "name": "二层.svg",
+      "title": "二层",
+      "url": "data/plans/plan_03.svg",
+      "bytes": 384046
+    },
+    {
+      "name": "屋顶.svg",
+      "title": "屋顶",
+      "url": "data/plans/plan_04.svg",
+      "bytes": 285222
+    }
+  ],
+  "source": "00-设计/平面图/"
+}

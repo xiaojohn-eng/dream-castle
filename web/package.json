@@ -1,0 +1,27 @@
+{
+  "name": "dream-castle-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "梦想城堡 · 小设计师的别墅 —— 整站与三维查看器",
+  "scripts": {
+    "build": "vite build && vite build --config scripts/play.vite.mjs && npm run cut",
+    "cut": "node src/game/工具/切段.mjs dist && node src/game/工具/出哪间表.mjs dist && node src/game/工具/先招呼.mjs dist",
+    "check": "python3 scripts/check_dist.py && node scripts/check_tex.mjs && node src/game/工具/切段.mjs dist --核 && node src/game/工具/出哪间表.mjs dist --核",
+    "start": "node ../跑起来.mjs",
+    "dev": "vite",
+    "preview": "vite preview --host 127.0.0.1",
+    "prebuild:data": "python3 scripts/build_words.py && node scripts/prebuild.mjs"
+  },
+  "dependencies": {
+    "@sparkjsdev/spark": "2.4.0",
+    "camera-controls": "3.1.2",
+    "n8ao": "2.1.2",
+    "three": "0.188.0",
+    "three-mesh-bvh": "0.10.1"
+  },
+  "devDependencies": {
+    "marked": "18.4.2",
+    "vite": "8.4.5"
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "*": [
+  "--colorq",
+  "112",
+  "--leafq",
+  "200"
+ ],
+ "furn_F2_RAIN.lm.d": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-电脑.json"
+ ],
+ "out_w.d": [
+  "--medpx",
+  "256"
+ ],
+ "out_w.m": [
+  "--datapx",
+  "128",
+  "--medpx",
+  "128",
+  "--leafpx",
+  "768",
+  "--flatpx",
+  "384"
+ ],
+ "furn_F2_RAIN.d": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-电脑.json"
+ ],
+ "furn_F2_RAIN.m": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-手机.json"
+ ],
+ "furn_F2_TNW.d": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-电脑.json"
+ ],
+ "furn_F2_TNW.m": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-手机.json"
+ ],
+ "furn_F2_RAIN.lm.m": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-手机.json"
+ ],
+ "furn_F2_TNW.lm.d": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-电脑.json"
+ ],
+ "furn_F2_TNW.lm.m": [
+  "--ovr",
+  "合装/压缩/料参数/RAIN-手机.json"
+ ],
+ "*.m": [
+  "--stepk",
+  "2"
+ ],
+ "out_n.m": [
+  "--leafpx",
+  "768"
+ ],
+ "out_s.m": [
+  "--leafpx",
+  "384"
+ ],
+ "out_nw.m": [
+  "--leafpx",
+  "320"
+ ],
+ "out_kn.m": [
+  "--leafpx",
+  "768"
+ ],
+ "out_fn.m": [
+  "--leafpx",
+  "768"
+ ],
+ "out_ks.m": [
+  "--leafpx",
+  "384"
+ ],
+ "out_fs.m": [
+  "--leafpx",
+  "384"
+ ]
+}

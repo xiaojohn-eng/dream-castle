@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fbf7f0" />
+  <meta name="robots" content="noindex,nofollow,noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="description" content="一位小设计师心中的梦想城堡别墅：喷泉、过山车、小动物园、屋顶无边泳池，做成可以走进去看的三维网页。" />
+  <title>梦想城堡 · 小设计师的别墅</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fbf7f0'/%3E%3Cpath d='M6 27V13l3-3 3 3v4h2v-6l2-3 2 3v6h2v-4l3-3 3 3v14z' fill='%23b88a4a'/%3E%3C/svg%3E" />
+  <script>/* 脚本还没到的时候：邀请链接少了 play.html 这一截的，马上送过去；直接打开别的页的，先不露首页那段 */
+    (function (h) { if (/^#room=[a-z0-9]+/i.test(h)) location.replace('play.html' + h); else if (/^#\/[a-z]/i.test(h)) document.documentElement.className = 'sub'; })(location.hash);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#app">跳到正文</a>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#/" aria-label="回到首页">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 27V13l3-3 3 3v4h2v-6l2-3 2 3v6h2v-4l3-3 3 3v14z" fill="currentColor"/></svg>
+      <span><b>梦想城堡</b><small>小设计师的别墅</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="site-nav" id="siteNav" aria-label="主菜单">
+      <a href="#/" data-route="">首页</a>
+      <a href="play.html" class="nav-play">一起玩</a>
+      <a href="#/tour" data-route="tour">三维看房</a>
+      <a href="#/pano" data-route="pano">360° 全景</a>
+      <a href="#/gallery" data-route="gallery">效果图</a>
+      <a href="#/doc" data-route="doc">设计说明</a>
+      <a href="#/plans" data-route="plans">平面图</a>
+      <a href="#/words" data-route="words">你说的话</a>
+      <a href="#/credits" data-route="credits">致谢</a>
+    </nav>
+  </header>
+  <main id="app" tabindex="-1">
+    <!-- 首页的标题和大钮先写死在这里：脚本、数据都没到，也看得见、点得动。样式在 src/pages/home-play.css -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-text">
+        <span class="hero-kicker">小设计师作品</span>
+        <h1>梦想城堡<br><small style="font-size:.55em;letter-spacing:.12em">小设计师的别墅</small></h1>
+        <p>一位小设计师口述的梦想城堡：门口有西式大喷泉和小过山车，屋里有玻璃旋转楼梯和透明电梯，楼顶是无边泳池，花园里住着羊驼、梅花鹿和小兔子。</p>
+        <div class="hero-acts">
+          <a class="play-btn" href="play.html"><img src="./src/pages/together.jpg" alt="" width="840" height="237" decoding="async" fetchpriority="low"><span><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#e5533d"/><path d="M18.500 13.800v20.400a1.600 1.600 0 0 0 2.500 1.300l15-10.200a1.600 1.600 0 0 0 0-2.600l-15-10.200a1.600 1.600 0 0 0-2.500 1.300z" fill="#fff"/></svg>进城堡玩</span></a>
+          <a class="btn primary" href="#/tour">走进城堡看看 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* 开场的样子：蓝图纸、白线、铅笔黄。只管 .k- 开头的；旧的加载页和开房小窗在这里收起来（类名 k-on 去掉就回来） */
+.k-on .g-load,.k-on .g-top .rm,.k-on .g-top .cp{display:none!important}
+.k-on .g-top{top:calc(68px + env(safe-area-inset-top))}
+.k-open{--vw:1vw;--vh:1vh;--p:0;--c:#e39a55;--hh:.8;--blue:31,83,151;position:absolute;inset:0;z-index:20;overflow:hidden;color:#fff;font-family:k-hei,"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif;background-color:rgb(var(--blue));background-image:radial-gradient(120% 90% at 50% 40%,rgba(90,150,220,.38),rgba(12,40,84,.42)),linear-gradient(rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:auto,120px 120px,120px 120px,24px 24px,24px 24px;transition:opacity .7s,transform .9s cubic-bezier(.4,0,.8,.6);touch-action:pan-x pan-y;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+@supports (width:1cqw){.k-open{container-type:size}.k-open>*{--vw:1cqw;--vh:1cqh}}
+.k-open.off{opacity:0;transform:scale(1.14);pointer-events:none}
+.k-open button{font-family:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.k-open button:focus-visible{outline:4px solid #ffe08a;outline-offset:3px;border-radius:18px}
+
+/* 城堡：白线先一笔笔画出来，铅笔再来回涂上颜色 */
+.k-stage{position:absolute;left:50%;top:50%;width:max(calc(var(--vw)*100),calc(var(--vh)*177.78));aspect-ratio:16/9;transform:translate(-50%,-50%)}
+.k-stage>*{position:absolute;inset:0;width:100%;height:100%}
+.k-stage svg:first-child path{fill:none;stroke:#eef6ff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:k-draw .9s ease-out calc(var(--i)*7ms) forwards}
+.k-stage svg:first-child path.f{stroke-width:1.7;stroke-opacity:.8}.k-stage svg:first-child path.t{stroke-width:2;stroke-opacity:.6}
+.k-stage .n path{stroke-width:2;stroke-opacity:.75}.k-stage .n text{fill:#eef6ff;font-size:30px;text-anchor:middle;opacity:.9}
+@keyframes k-draw{to{stroke-dashoffset:0}}
+.k-full{opacity:0;transition:opacity .9s;object-fit:cover}.k-open.all .k-full{opacity:1}
+.k-stage .k-pen{width:44px;height:147px;inset:auto;left:-22px;top:-146px;transform-origin:50% 100%;filter:drop-shadow(0 6px 8px rgba(10,30,60,.4));transition:opacity .4s;will-change:transform}.k-open.all .k-pen{opacity:0}
+.k-veil{position:absolute;inset:0;opacity:0;transition:opacity .5s;background:linear-gradient(90deg,rgba(var(--blue),0) 24%,rgba(var(--blue),.45) 38%,rgba(var(--blue),.95) 50%)}
+.k-open:is([data-page=pick],[data-page=call],[data-page=err]) .k-veil{opacity:1}
+.k-open:is([data-page=call],[data-page=err]) .k-veil{background:rgba(var(--blue),.82)}
+
+.k-head{position:absolute;left:0;right:0;top:calc(var(--vh)*5 + env(safe-area-inset-top));text-align:center;transition:opacity .4s;pointer-events:none}
+.k-head h1{margin:0;font-weight:400;font-size:clamp(44px,calc(var(--vh)*12),92px);line-height:1.1;letter-spacing:.06em;text-shadow:0 3px 0 rgba(12,40,84,.55),0 0 26px rgba(12,40,84,.55);transform:rotate(-1.5deg)}
+.k-say{margin:6px 0 0;font-size:24px;text-shadow:0 2px 6px rgba(12,40,84,.8)}
+.k-open:is([data-page=pick],[data-page=call],[data-page=err]) .k-head{opacity:0}
+.k-bar{position:absolute;left:50%;bottom:calc(var(--vh)*6 + env(safe-area-inset-bottom));width:min(440px,calc(var(--vw)*76));height:22px;transform:translateX(-50%);border:3px solid #fff;border-radius:13px;background:rgba(16,50,100,.55);transition:opacity .4s;pointer-events:none}
+.k-bar i{position:absolute;inset:3px;border-radius:8px;background:repeating-linear-gradient(115deg,#ffc93a 0 9px,#ffd967 9px 14px);clip-path:inset(0 calc((1 - var(--p))*100%) 0 0 round 8px)}
+.k-bar b{position:absolute;left:0;right:0;bottom:28px;text-align:center;font-weight:400;font-size:26px;text-shadow:0 2px 6px rgba(12,40,84,.8)}
+.k-open:is([data-page=pick],[data-page=call],[data-page=err]) .k-bar{top:calc(8px + env(safe-area-inset-top));bottom:auto;width:120px;height:14px;border-width:2px;left:calc(76px + env(safe-area-inset-left))}
+.k-open:is([data-page=pick],[data-page=call],[data-page=err]) .k-bar b{left:128px;right:auto;bottom:-6px;font-size:17px}
+.k-open:is([data-page=pick],[data-page=call],[data-page=err]).all .k-bar{opacity:0}
+
+.k-open section{position:absolute;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}
+.k-open[data-page=pick] .k-pick,.k-open[data-page=call] .k-call,.k-open[data-page=err] .k-err{visibility:visible;opacity:1}
+
+.k-open[data-page=gone] :is(.k-head,.k-bar),.k-open[data-page=wait].all .k-bar{opacity:0;transition:none}
+
+/* 选小人 */
+.k-pick{display:grid;grid-template:"hero h2" auto "hero rows" 1fr "card go" auto/42% 1fr;gap:calc(var(--vh)*1.4) calc(var(--vw)*2);padding:calc(var(--vh)*3) calc(var(--vw)*3);box-sizing:border-box;max-width:1500px;margin:0 auto}
+.k-pick h2{grid-area:h2;margin:0;text-align:center;font-weight:400;font-size:clamp(28px,calc(var(--vh)*7),60px);line-height:1.1;letter-spacing:.05em;text-shadow:0 3px 0 rgba(12,40,84,.5)}
+.k-hero{grid-area:hero;position:relative;min-height:0}
+.k-hero img{position:absolute;left:50%;bottom:3%;height:calc(var(--hh)*96%);transform:translateX(-50%);filter:drop-shadow(0 10px 14px rgba(10,30,60,.45));transform-origin:50% 100%;display:none}
+.picked .k-hero img{display:block}
+.k-spot{position:absolute;left:50%;bottom:-1%;width:min(86%,calc(var(--vh)*62));height:13%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,var(--c),rgba(255,255,255,.12) 92%);border:3px solid rgba(255,255,255,.85);opacity:0;transition:opacity .3s}.picked .k-spot{opacity:.95}
+.k-hero em{position:absolute;left:calc(50% + min(13%,80px));bottom:calc(var(--hh)*90%);font-style:normal;font-size:30px;color:#4a3426;background:#fff7e6;padding:9px 20px;border-radius:24px 24px 24px 5px;opacity:0;box-shadow:0 5px 14px rgba(10,30,60,.35)}
+.hop img{animation:k-hop .62s cubic-bezier(.3,1.5,.5,1),k-wave .5s ease-in-out .62s 3 alternate,k-breathe 2.6s ease-in-out 2.2s infinite alternate}.hop em{animation:k-hi 1.9s .35s both}
+@keyframes k-hop{0%{transform:translate(20%,18%) scale(.35,.4)}45%{transform:translate(-50%,-13%) scale(.96,1.07)}78%{transform:translate(-50%,0) scale(1.07,.92)}to{transform:translateX(-50%)}}
+@keyframes k-wave{0%{transform:translateX(-50%)}to{transform:translateX(-50%) rotate(5.5deg)}}
+@keyframes k-breathe{to{transform:translateX(-50%) scale(1.012,.988)}}
+@keyframes k-hi{0%{opacity:0;transform:scale(.4)}14%,80%{opacity:1;transform:none}to{opacity:0}}
+.k-card{grid-area:card;display:flex;align-items:center;justify-content:center;gap:14px;visibility:hidden}.picked .k-card{visibility:visible}
+.k-card b{font-weight:400;font-size:clamp(26px,calc(var(--vh)*6),44px);text-shadow:0 2px 0 rgba(12,40,84,.5)}
+.k-open .k-dice{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:24px;background:rgba(255,247,230,.95);color:#4a3426;font-size:19px;white-space:nowrap}.k-dice svg{width:24px;height:24px;color:#2f66ab}
+.k-rows{grid-area:rows;position:relative;min-height:0;display:flex;flex-direction:column;gap:calc(var(--vh)*1.2)}
+.k-rows>div{isolation:isolate;flex:1;min-height:0;display:flex;justify-content:space-evenly;position:relative}
+.k-rows>div::after{content:"";position:absolute;left:0;right:0;bottom:24px;height:10px;border-top:2.5px solid rgba(255,255,255,.8);background:repeating-linear-gradient(125deg,rgba(255,255,255,.4) 0 1.5px,transparent 1.5px 9px);z-index:-1}
+.k-open .k-kid{flex:1;height:100%;min-width:0;position:relative}
+.k-kid img{position:absolute;left:50%;bottom:27px;height:calc((100% - 27px)*var(--h)*.99);transform:translateX(-50%);transform-origin:50% 100%;animation:k-sway 2.4s ease-in-out infinite alternate;filter:drop-shadow(0 4px 4px rgba(10,30,60,.35))}
+.k-kid:nth-child(2n) img{animation-delay:-.9s;animation-duration:2.9s}.k-kid:nth-child(3) img{animation-delay:-1.7s}
+@keyframes k-sway{from{transform:translateX(-50%) rotate(-1.2deg)}to{transform:translateX(-50%) rotate(1.2deg)}}
+.k-kid b{position:absolute;left:0;right:0;bottom:-4px;text-align:center;font-weight:400;font-size:19px;line-height:22px;white-space:nowrap}
+.k-kid:hover img{filter:drop-shadow(0 0 9px #ffe08a)}.k-kid.on img{filter:brightness(0) invert(1);opacity:.3;animation:none}.k-kid.on b{color:#ffd75e}
+.k-kid.in::after{content:"在里面";position:absolute;left:50%;top:0;transform:translateX(-50%);font-size:14px;line-height:1;background:#7ed58c;color:#173d22;border-radius:12px;padding:5px 9px;white-space:nowrap}
+.k-hand{width:58px;height:66px;filter:drop-shadow(0 4px 5px rgba(10,30,60,.4))}.k-rows .k-hand{position:absolute;left:12%;top:36%;pointer-events:none;animation:k-tap 4.4s ease-in-out 1s infinite both}.picked .k-rows .k-hand{display:none}
+@keyframes k-tap{0%{left:8%;opacity:0}12%{left:10%;opacity:1;transform:none}20%{transform:translateY(-12px) scale(.88)}28%{transform:none}48%{left:58%;top:36%;transform:none}56%{transform:translateY(-12px) scale(.88)}64%{transform:none}84%{left:36%;top:80%;opacity:1}100%{left:36%;top:80%;opacity:0}}
+
+/* 按钮是一支铅笔：左边橡皮，右边笔尖 */
+.k-open .k-btn{position:relative;height:66px;min-width:230px;padding:0 74px 0 58px;font-size:30px;letter-spacing:.08em;color:#4a3426;white-space:nowrap;filter:drop-shadow(0 6px 8px rgba(10,30,60,.4));transition:transform .12s}
+.k-btn span{position:relative}.k-btn::before{content:"";position:absolute;inset:0 40px 0 0;border-radius:18px 0 0 18px;background:linear-gradient(90deg,#ff9c9d 22px,#c9ced6 22px 28px,#eef1f5 28px 33px,#c9ced6 33px 40px,transparent 40px),linear-gradient(#ffdf7a 0 27%,#ffc93a 27% 73%,#eea917 73%)}
+.k-btn i{position:absolute;right:0;top:0;width:41px;height:100%;background:linear-gradient(90deg,transparent 27px,#4a4038 27px),#f3d5a8;clip-path:polygon(0 0,100% 50%,0 100%)}
+.k-open .k-btn:active{transform:scale(.95)}.k-go{grid-area:go;justify-self:center;visibility:hidden}.picked .k-go{visibility:visible;animation:k-pulse 1.7s ease-in-out 1.6s infinite}@keyframes k-pulse{50%{transform:scale(1.05)}}
+.k-soft{opacity:.92}.k-soft::before{background:linear-gradient(90deg,#9fb6d6 22px,#c9ced6 22px 28px,#eef1f5 28px 33px,#c9ced6 33px 40px,transparent 40px),linear-gradient(#fffaf0 0 27%,#fff1d6 27% 73%,#e8d6b4 73%)}
+
+/* 叫家里人来 / 我先自己玩 */
+.k-call{display:flex;align-items:center;justify-content:center;gap:calc(var(--vw)*3);padding:calc(var(--vh)*9) calc(var(--vw)*4) calc(var(--vh)*6);box-sizing:border-box}
+.k-open .k-big{position:relative;height:min(100%,460px);flex:0 1 330px;border-radius:34px;color:#4a3426;background:#fff7e6;box-shadow:0 10px 26px rgba(10,30,60,.4),inset 0 0 0 7px #fff7e6,inset 0 0 0 9px rgba(47,102,171,.35);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:20px 14px 22px;box-sizing:border-box;transition:transform .12s}
+.k-open .k-big:active{transform:scale(.97)}.k-open .k-fam{flex-basis:560px;background:linear-gradient(#ffe48f,#ffc93a);box-shadow:0 10px 26px rgba(10,30,60,.4),inset 0 0 0 7px #ffd75e,inset 0 0 0 9px rgba(255,255,255,.75);animation:k-pulse 2.2s ease-in-out 1s infinite}
+.k-big div{flex:1;min-height:0;width:100%;display:flex;align-items:flex-end;justify-content:center}.k-big div img{height:calc(var(--h)*98%);min-width:0;filter:drop-shadow(0 5px 5px rgba(90,60,20,.35))}.k-fam div img{margin:0 -2.4%;max-width:21%;object-fit:contain;object-position:bottom}
+.k-fam div img{animation:k-peek .5s cubic-bezier(.3,1.5,.5,1) both}.k-fam div img:nth-child(2){animation-delay:.07s}.k-fam div img:nth-child(3){animation-delay:.14s}.k-fam div img:nth-child(4){animation-delay:.21s}.k-fam div img:nth-child(5){animation-delay:.28s}.k-fam div img:nth-child(6){animation-delay:.35s}.k-fam div img:nth-child(7){animation-delay:.42s}@keyframes k-peek{from{transform:translateY(40%) scale(.6);opacity:0}}
+.k-big b{font-weight:400;font-size:clamp(26px,calc(var(--vh)*8),42px);line-height:1.25;margin-top:10px;white-space:nowrap}.k-big small{font-size:19px;min-height:24px}.k-fam.wait{animation:none}.k-fam.wait div img{animation:k-bob .5s ease-in-out infinite alternate}.k-fam.wait div img:nth-child(2n){animation-delay:-.5s}@keyframes k-bob{to{transform:translateY(-7%)}}.k-fam.ok{background:linear-gradient(#c9f2c4,#8fdc93)!important;animation:none!important}.k-fam.tap{outline:6px solid #fff}
+
+/* 进不去：看图就懂 */
+.k-err{display:grid;place-items:center}.k-note{width:min(560px,calc(var(--vw)*88));box-sizing:border-box;padding:26px 20px;border-radius:34px;background:#fff7e6;color:#4a3426;text-align:center;box-shadow:0 12px 30px rgba(10,30,60,.45),inset 0 0 0 7px #fff7e6,inset 0 0 0 9px rgba(47,102,171,.35)}
+.k-heads{display:flex;justify-content:center;height:min(110px,calc(var(--vh)*24))}.k-heads img{height:100%;margin:0 -1.2%;max-width:14%;object-fit:contain;object-position:bottom}.k-heads svg{height:100%;color:#2f66ab}.k-note>b{display:block;font-weight:400;font-size:29px;margin:14px 0 18px}.k-acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.k-acts .k-btn{font-size:24px;height:58px;min-width:0}
+
+/* 竖着拿：城堡在上，人在前，八个人在下 */
+@media (max-aspect-ratio:1/1){
+.k-stage{top:calc(var(--vh)*13);width:auto;height:calc(var(--vh)*68);transform:translateX(-50%) translateY(-1%);-webkit-mask:linear-gradient(transparent,#000 9%,#000 88%,transparent);mask:linear-gradient(transparent,#000 9%,#000 88%,transparent)}
+.k-stage svg:first-child path{stroke-width:3}.k-stage .n text{font-size:36px}.k-head{top:calc(var(--vh)*5 + env(safe-area-inset-top))}.k-head h1{font-size:clamp(46px,calc(var(--vw)*15),92px)}
+.k-stage{transition:top .6s}.k-open:is([data-page=pick],[data-page=call],[data-page=err]) .k-stage{top:0}
+.k-veil{background:linear-gradient(rgba(var(--blue),.25),rgba(var(--blue),0) 14%,rgba(var(--blue),.1) 40%,rgba(var(--blue),.96) 56%)}
+.k-pick{grid-template:"h2" auto "hero" 1fr "card" auto "rows" 37% "go" auto/1fr;gap:calc(var(--vh)*1.1);padding:calc(var(--vh)*4.5) 10px calc(var(--vh)*2.2);max-width:760px}.k-pick h2{font-size:clamp(34px,calc(var(--vw)*10.5),64px)}
+.k-hero img{height:calc(var(--hh)*100%)}.k-spot{height:11%;width:62%}.k-kid b{font-size:18px}
+.k-call{flex-direction:column;padding:calc(var(--vh)*8) 22px calc(var(--vh)*5);gap:calc(var(--vh)*3)}.k-open .k-big{width:100%;max-width:560px;height:32%;flex:none}.k-open .k-fam{height:50%}.k-fam div{flex-wrap:wrap;align-content:flex-end;row-gap:4px}.k-fam div img{height:calc(var(--h)*52%);max-width:none;margin:0 1.5%}.k-big b{font-size:clamp(30px,calc(var(--vw)*9),46px)}
+}
+/* 手机横着，很矮 */
+@media (max-height:440px) and (min-aspect-ratio:1/1){.k-open .k-btn{height:54px;font-size:26px}.k-pick{padding-top:8px;padding-bottom:10px;gap:6px 14px}.k-kid b{font-size:16px}.k-hero em{font-size:24px;padding:6px 16px}.k-hero img{height:calc(var(--hh)*91%)}.k-note{padding:16px}.k-note>b{margin:8px 0 12px;font-size:25px}.k-stage .k-pen{width:33px;height:110px;left:-16px;top:-109px}}
+
+/* 进了城堡以后：左上角叫人，一次只教一样 */
+.k-inv{position:absolute;left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));height:48px;padding:0 18px;border:0;border-radius:24px;background:#ffcf4a;color:#4a3426;font:400 19px/1 k-hei,"PingFang SC",sans-serif;letter-spacing:.04em;box-shadow:0 3px 10px rgba(60,40,20,.28);cursor:pointer}.k-inv[hidden]{display:none}
+.k-tip{position:absolute;pointer-events:none;opacity:0;transition:opacity .25s;font-family:k-hei,"PingFang SC",sans-serif}.k-tip.on{opacity:1}
+.k-tip .k-hand{position:absolute;left:-26px;top:-14px}.k-tip.joy .k-hand{animation:k-push 2.6s ease-in-out infinite}@keyframes k-push{0%,100%{transform:none}25%{transform:translateY(-44px)}50%{transform:none}65%{transform:translateX(-34px)}82%{transform:translateX(34px)}}
+.k-tip.jump .k-hand{left:-29px;top:-76px;transform:rotate(180deg);animation:k-press 1.1s ease-in-out infinite}@keyframes k-press{0%,100%{transform:translateY(-12px) rotate(180deg)}50%{transform:rotate(180deg)}}
+.k-jump .g-btns .j{animation:k-ring 1.1s ease-out infinite;background:rgba(255,206,60,.96)}@keyframes k-ring{0%{box-shadow:0 0 0 0 rgba(255,222,110,.95)}100%{box-shadow:0 0 0 26px rgba(255,222,110,0)}}
+.k-tip.wasd,.k-tip.space{left:50%;bottom:17%;transform:translateX(-50%)}.k-tip kbd{display:inline-grid;place-items:center;width:62px;height:62px;border-radius:15px;background:#fff7e6;color:#4a3426;font:400 28px/1 k-hei,"PingFang SC",sans-serif;box-shadow:0 6px 0 #d9c39a,0 9px 16px rgba(40,30,10,.35)}
+.k-tip.wasd{width:206px;height:134px}.k-tip.wasd kbd{position:absolute;left:72px;top:0;animation:k-key 2.4s infinite}.k-tip.wasd kbd:nth-child(n+2){top:72px;left:0}.k-tip.wasd kbd:nth-child(3){left:72px;animation-delay:1.2s}.k-tip.wasd kbd:nth-child(4){left:144px;animation-delay:1.8s}.k-tip.wasd kbd:nth-child(2){animation-delay:.6s}@keyframes k-key{0%,24%,100%{transform:none;background:#fff7e6}8%,16%{transform:translateY(5px);background:#ffd75e}}
+.k-tip.space{text-align:center}.k-tip.space kbd{width:240px;font-size:24px;animation:k-key 1.2s infinite}.k-tip.space b{display:block;margin-top:14px;font-weight:400;font-size:34px;color:#fff;text-shadow:0 2px 6px rgba(40,30,10,.8)}
+@media (prefers-reduced-motion:reduce){.k-open *,.k-tip *{animation-duration:.01s!important;animation-iteration-count:1!important}}

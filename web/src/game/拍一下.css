@@ -1,0 +1,14 @@
+/* 拍一下：望远镜的圆框、看星星、随身小东西的按钮 */
+.g-tapscope{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;display:grid;place-items:center;background:radial-gradient(circle at 50% 46%,transparent 0 min(36vh,40vw),rgba(24,18,30,.55) min(36.6vh,40.6vw),rgba(24,18,30,.93) min(43vh,47vw))}
+.g-tapscope.on{opacity:1}
+.g-tapscope svg{width:min(72vh,80vw);height:min(72vh,80vw);margin-bottom:8vh;border-radius:50%;background:radial-gradient(circle at 50% 60%,#2b3a78,#121a3e 70%,#0a0f28);display:none}
+.g-tapscope.sky svg{display:block}
+.g-tapscope text{fill:#ffe9b0;font:700 7px system-ui,sans-serif;text-anchor:middle}
+.g-tapscope line{stroke:#ffe9b0;stroke-width:.7;stroke-linecap:round;opacity:.75;stroke-dasharray:60;stroke-dashoffset:60;animation:g-tapline 1s ease-out forwards}
+.g-tapscope circle{animation:g-taptw 3.2s ease-in-out infinite}
+@keyframes g-tapline{to{stroke-dashoffset:0}}
+@keyframes g-taptw{50%{opacity:.62}}
+.g-tapkit{position:absolute;right:calc(302px + env(safe-area-inset-right));bottom:calc(110px + env(safe-area-inset-bottom));width:64px;height:64px;border-radius:50%;border:2px solid rgba(255,255,255,.75);background:rgba(255,214,226,.86);color:#3a2c26;font:700 14px/1.1 system-ui,sans-serif;pointer-events:auto;touch-action:none;display:none}@media (max-width:560px) and (orientation:portrait){.touch .g-tapkit{right:auto;left:calc(12px + env(safe-area-inset-left));bottom:calc(158px + env(safe-area-inset-bottom))}}
+.g-tapkit.on{display:block}.g-tapkit.wait{opacity:.45}.g-tapkit:active{transform:scale(.94)}
+.g-hud:not(.touch) .g-tapkit{right:18px;bottom:calc(var(--kh,12px) + 8px);width:auto;height:auto;border-radius:14px;padding:10px 14px}
+@media (prefers-reduced-motion:reduce){.g-tapscope circle,.g-tapscope line{animation:none;stroke-dashoffset:0}}

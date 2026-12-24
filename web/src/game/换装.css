@@ -1,0 +1,12 @@
+/* 换装的板子：六个一排，全是图。竖屏在下面，横屏在右边 */
+.hz{position:absolute;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;pointer-events:none;width:min(384px,calc(100% - 16px))}.hz[hidden]{display:none}
+.hz-g{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;padding:10px;border-radius:20px;background:rgba(255,250,240,.93);box-shadow:0 8px 28px rgba(60,40,20,.3),inset 0 0 0 2px #e6d3ab;pointer-events:auto;touch-action:none}
+.hz button{pointer-events:auto;touch-action:none;cursor:pointer;border:0;padding:0;-webkit-tap-highlight-color:transparent}
+.hz-g button{height:58px;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 2px #eadfc8;display:grid;place-items:center;transition:transform .12s}.hz-g button svg{width:46px;height:48px;display:block}
+.hz-g button.on{background:#ffeab0;box-shadow:inset 0 0 0 4px #f0a02c}.hz-g button:active{transform:scale(.9)}
+.hz-p{background:#f3f8ff!important}.hz-h{background:#fff6ee!important}.hz-g .hz-p.on,.hz-g .hz-h.on{background:#ffeab0!important}
+.hz-t{display:flex;justify-content:space-between;padding:0 6px 10px}.hz-t button{width:64px;height:64px;border-radius:50%;background:#fff3da;box-shadow:0 3px 10px rgba(60,40,20,.3)}.hz-t svg{width:40px;height:40px;display:block;margin:auto}.hz-t .hz-ok{background:#58b368}.hz-t .dim{opacity:.45}
+.hz-on .g-joy,.hz-on .g-btns,.hz-on .g-tip,.hz-on .g-tapkit,.hz-on .g-keys,.hz-on .m-btn,.hz-on .s-box{visibility:hidden}
+@media (orientation:landscape){.hz{left:auto;right:calc(14px + env(safe-area-inset-right));bottom:50%;transform:translateY(50%)}}
+@media (max-height:360px){.hz-g button{height:48px}.hz-g button svg{width:36px;height:38px}.hz-t{padding-bottom:6px}.hz-t button{width:52px;height:52px}}
+@media (max-width:350px){.hz-g{gap:4px;padding:7px}.hz-g button{height:50px}.hz-g button svg{width:38px;height:40px}}
